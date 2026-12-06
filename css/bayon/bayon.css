@@ -1,0 +1,899 @@
+:root {
+  --green: #0f2e1f;
+  --green-2: #17402c;
+  --gold: #d4a94a;
+  --cream: #faf6ec;
+  --mint: #e4ecd9;
+  --text: #1f2937;
+}
+
+/* ===== Reset (Tailwind ធ្វើឱ្យស្វ័យប្រវត្តិ តែ CSS ធម្មតាត្រូវសរសេរ) ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+img,
+svg {
+  display: block;
+}
+
+/* ===== Variables ===== */
+:root {
+  --green: #002d25;
+  --gold: #e6c874;
+}
+
+/* ===== Header ===== */
+.site-header {
+  background: var(--green);
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 24px;
+}
+
+/* ===== Brand ===== */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.brand-text {
+  line-height: 1.25;
+}
+.brand-title {
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gold);
+}
+.brand-subtitle {
+  font-size: 12px;
+  line-height: 1.625;
+  color: var(--gold);
+}
+
+/* ===== Nav (លាក់លើទូរស័ព្ទ) ===== */
+.main-nav {
+  display: none;
+  align-items: center;
+  gap: 32px;
+  font-size: 14px;
+}
+.nav-link {
+  transition: color 0.15s;
+}
+.nav-link:hover {
+  color: var(--gold);
+}
+.nav-link-active {
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+  color: var(--gold);
+}
+
+/* ===== Dropdown ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+.dropdown-btn:hover {
+  color: var(--gold);
+}
+
+.dropdown-arrow {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  transition: transform 0.15s;
+}
+.dropdown:hover .dropdown-arrow,
+.dropdown:focus-within .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* padding-top ភ្ជាប់ចន្លោះ ដើម្បីកុំឱ្យ menu បិទពេលរំកិល mouse */
+.dropdown-wrap {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  z-index: 50;
+  padding-top: 12px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: all 0.15s;
+}
+.dropdown:hover .dropdown-wrap,
+.dropdown:focus-within .dropdown-wrap {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dropdown-menu {
+  width: 192px;
+  overflow: hidden;
+  padding: 8px 0;
+  background: var(--green);
+  border: 1px solid rgba(230, 200, 116, 0.3);
+  border-radius: 8px;
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+.dropdown-menu a {
+  display: block;
+  padding: 8px 16px;
+}
+.dropdown-menu a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--gold);
+}
+
+.menu-footer {
+  margin-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 4px;
+}
+.menu-footer a {
+  color: var(--gold);
+}
+
+/* ===== Search (លាក់លើអេក្រង់តូច) ===== */
+.search-box {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  width: 224px;
+  padding: 6px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 9999px;
+}
+.search-box input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font-size: 12px;
+}
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+.search-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ===== Language ===== */
+.lang {
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--gold);
+}
+
+/* ===== Responsive ===== */
+/* md: 768px ឡើងទៅ */
+@media (min-width: 768px) {
+  .header-inner {
+    padding: 0 5%;
+  }
+  .brand-logo {
+    width: 56px;
+    height: 56px;
+  }
+  .brand-title {
+    font-size: 20px;
+  }
+  .brand-subtitle {
+    font-size: 14px;
+  }
+  .main-nav {
+    display: flex;
+  }
+}
+/* lg: 1024px ឡើងទៅ */
+@media (min-width: 1024px) {
+  .search-box {
+    display: flex;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:root {
+  --green: #0f2e1f;
+  --gold: #d4a94a;
+}
+
+body {
+  font-family: "Kantumruy Pro", Arial, sans-serif;
+}
+
+.page {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== Hero (រូបថតនៅខាងក្រោយ + gradient ពណ៌បៃតងពីឆ្វេង) ===== */
+.hero {
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      var(--green) 0%,
+      rgba(15, 46, 31, 0.85) 30%,
+      rgba(15, 46, 31, 0) 65%
+    ),
+    url("../images/hero.jpg") center / cover no-repeat,
+    linear-gradient(
+      180deg,
+      #3a4a3a 0%,
+      #c98a3a 60%,
+      #1f3a2a 100%
+    ); /* បង្ហាញពេលមិនទាន់មានរូប */
+}
+
+/* ក្រុមលំនាំតុបតែងនៅគែមឆ្វេង */
+.hero-pattern {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 36px;
+  opacity: 0.35;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0 6px,
+      rgba(212, 169, 74, 0.55) 6px 7px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 6px,
+      rgba(212, 169, 74, 0.55) 6px 7px
+    );
+}
+
+/* ===== Content ===== */
+.hero-content {
+  position: relative; /* នៅលើ gradient */
+  padding: 32px 5% 32px calc(5% + 36px);
+  max-width: 640px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+.breadcrumb-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--gold);
+}
+.breadcrumb a:hover {
+  color: var(--gold);
+}
+.breadcrumb-sep {
+  opacity: 0.7;
+}
+
+/* Title */
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+.hero-title-kh {
+  font-size: 30px;
+  line-height: 1.5;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Gold divider with diamond in the middle */
+.hero-divider {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 150px;
+  margin: 12px 0;
+}
+.hero-divider::before,
+.hero-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--gold);
+}
+.diamond {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+}
+
+/* Tagline */
+.hero-tagline {
+  font-size: 14px;
+  line-height: 1.6;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 700px) {
+  .hero {
+    min-height: 240px;
+    background:
+      linear-gradient(
+        90deg,
+        var(--green) 0%,
+        rgba(15, 46, 31, 0.8) 55%,
+        rgba(15, 46, 31, 0.2) 100%
+      ),
+      url("../images/hero.jpg") 70% center / cover no-repeat,
+      linear-gradient(180deg, #3a4a3a 0%, #c98a3a 60%, #1f3a2a 100%);
+  }
+  .hero-title {
+    font-size: 38px;
+  }
+  .hero-title-kh {
+    font-size: 24px;
+  }
+}
+
+.Photo {
+  position: absolute;
+  top: 0; /* inset-y-0 */
+  bottom: 0; /* inset-y-0 */
+  right: 0; /* right-0 */
+  height: 100%; /* h-full */
+  width: 100%; /* w-full */
+  object-fit: cover; /* object-cover */
+  object-position: right; /* object-right */
+}
+
+/* md: 768px ឡើងទៅ */
+@media (min-width: 768px) {
+  .Photo {
+    width: 60%; /* md:w-3/5 */
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+img,
+svg {
+  display: block;
+}
+
+:root {
+  --green: #002d25;
+  --gold: #e6c874;
+}
+
+body {
+  line-height: 1.5;
+}
+
+hero {
+  position: relative; /* ធាតុ absolute ខាងក្នុងយកតាមវា */
+  overflow: hidden;
+  background: var(--green);
+  color: #fff;
+}
+.hero-img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 45, 37, 0.85);
+}
+.hero-content {
+  position: relative;
+  display: flex;
+  justify-content: flex-start; /* ដាក់ទៅខាងឆ្វេង (ផ្ដេក) */
+  align-items: center; /* កណ្ដាលតាមបណ្ដោយឈរប៉ុណ្ណោះ */
+  width: 100%;
+  min-height: 280px;
+  padding: 48px 24px;
+  text-align: left; /* អក្សរតម្រឹមឆ្វេង */
+}
+
+.hero-inner {
+  max-width: 36rem;
+  margin-right: auto; /* រុញទៅឆ្វេង */
+  text-align: left;
+}
+
+/* .hero-eyebrow, .hero-title, .hero-kh ទុកដដែល */
+
+.hero-desc {
+  margin-top: 12px;
+  max-width: 24rem;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ===== Button ===== */
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 8px 20px;
+  border: 1px solid var(--gold);
+  border-radius: 9999px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--gold);
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.hero-btn:hover {
+  background: var(--gold);
+  color: var(--green);
+}
+.hero-btn-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ===== md: 768px ឡើងទៅ ===== */
+@media (min-width: 768px) {
+  .hero-img {
+    width: 60%;
+  }
+
+  .hero-overlay {
+    background-color: transparent;
+    background-image: linear-gradient(
+      90deg,
+      #002d25 40%,
+      rgba(0, 45, 37, 0.6) 60%,
+      transparent 85%
+    );
+  }
+
+  .hero-content {
+    min-height: 340px;
+    padding: 32px 5%;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+  .hero-kh {
+    font-size: 24px;
+  }
+  .hero-desc {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+/* ===== lg: 1024px ឡើងទៅ ===== */
+@media (min-width: 1024px) {
+  .hero-content {
+    min-height: 400px;
+  }
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px;
+}
+/* .main-right-pic img {
+  max-width: 300px;
+  max-height: auto;
+} */
+.main-left-pic1 {
+  max-width: 90%;
+}
+
+.main-left {
+  display: grid;
+  gap: 24px;
+}
+.main-photo {
+  height: 300px;
+  border-radius: 12px;
+  width: 600px;
+}
+
+.title {
+  font-family: "Lora", serif;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+.title::before {
+  content: "◆ ";
+  color: var(--gold);
+  font-size: 0.7em;
+}
+.title.center {
+  text-align: center;
+}
+
+/*.history {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+  align-items: center;
+  text-align: 200px;
+}*/
+.history {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.history img {
+  border-radius: 10px;
+  height: 270px;
+  width: 250px;
+}
+.checklist {
+  list-style: none;
+  margin-top: 10px;
+}
+.checklist li::before {
+  content: "✔ ";
+  color: var(--green);
+  font-weight: 700;
+}
+
+/* Quick Facts */
+.facts {
+  align-self: start;
+  background: var(--green);
+  color: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  border-bottom: 4px solid var(--gold);
+}
+.facts h2 {
+  font-family: "Lora", serif;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.facts dt {
+  color: var(--gold);
+  font-weight: 600;
+  margin-top: 12px;
+}
+.facts dd {
+  font-size: 0.9rem;
+}
+.btn-outline {
+  display: block;
+  margin-top: 20px;
+  padding: 8px;
+  text-align: center;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--gold);
+}
+
+/* ---------- 4. Gallery ---------- */
+.gallery {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 24px 28px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.gallery-grid img {
+  height: 200px;
+  border-radius: 8px;
+}
+
+/* ---------- 5. Visitor info ---------- */
+.visit {
+  background: #edf0e3;
+  border-radius: 9px;
+  padding: 16px;
+  max-width: 1152px;
+  margin: 0 auto 28px;
+  padding: 20px 24px;
+  border-radius: 12px;
+}
+.visit h2 {
+  font-family: "Lora", serif;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+.visit-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 40px;
+}
+.btn-solid {
+  margin-left: auto;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+}
+
+/* ---------- 7. Mobile ---------- */
+@media (max-width: 800px) {
+  .site-header {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+  .hero {
+    padding: 36px 20px;
+  }
+  .main {
+    grid-template-columns: 1fr;
+  }
+  .history {
+    grid-template-columns: 1fr;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .btn-solid {
+    margin-left: 0;
+  }
+}
+
+/* ---------- Variables (ជំនួស bg-[#002D25] និង text-[#e6c874]) ---------- */
+:root {
+  --green: #002d25;
+  --gold: #e6c874;
+}
+
+/* ---------- Reset តូច (Tailwind ធ្វើឱ្យស្វ័យប្រវត្តិ) ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.hero h1,
+.hero p {
+  margin: 0;
+}
+.hero img {
+  display: block;
+  max-width: 100%;
+}
+.hero a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Section ---------- */
+.hero {
+  position: relative; /* relative */
+  overflow: hidden; /* overflow-hidden */
+  background-color: var(--green);
+  color: #fff; /* text-white */
+}
+
+/* ---------- រូបផ្ទៃខាងក្រោយ ---------- */
+.hero__img {
+  position: absolute; /* absolute */
+  top: 0;
+  bottom: 0; /* inset-y-0 */
+  right: 0; /* right-0 */
+  width: 100%; /* w-full */
+  height: 100%; /* h-full */
+  object-fit: cover; /* object-cover */
+  object-position: right; /* object-right */
+}
+
+/* ---------- ស្រទាប់ស្រអាប់ ---------- */
+.hero__overlay {
+  position: absolute;
+  inset: 0; /* inset-0 */
+  background-color: rgba(0, 45, 37, 0.85); /* bg-[#002D25]/85 */
+}
+
+/* ---------- ខ្លឹមសារ ---------- */
+.hero__inner {
+  position: relative;
+  display: flex;
+  align-items: center; /* items-center */
+  margin: 0 0; /* mx-auto */
+  min-height: 280px; /* min-h-[280px] */
+  padding: 3rem 1.5rem; /* py-12 px-6 */
+}
+.hero__content {
+  max-width: 36rem;
+} /* max-w-xl */
+
+.hero__welcome {
+  font-size: 0.875rem; /* text-sm */
+  line-height: 1.25rem;
+  letter-spacing: 0.025em; /* tracking-wide */
+  color: var(--gold);
+}
+
+.hero__title {
+  margin-top: 0.5rem; /* mt-2 */
+  font-family:
+    ui-serif, Georgia, Cambria, "Times New Roman", serif; /* font-serif */
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 600; /* font-semibold */
+  line-height: 1.25; /* leading-tight */
+}
+
+.hero__km {
+  margin-top: 0.75rem; /* mt-3 */
+  font-size: 1.25rem; /* text-xl */
+  line-height: 1.625; /* leading-relaxed */
+}
+
+.hero__desc {
+  margin-top: 0.75rem;
+  max-width: 24rem; /* max-w-sm */
+  font-size: 0.875rem; /* text-sm */
+  line-height: 1.25rem;
+  color: rgba(255, 255, 255, 0.9); /* text-white/90 */
+}
+
+/* ---------- ប៊ូតុង ---------- */
+.hero__btn {
+  display: inline-flex; /* inline-flex */
+  align-items: center;
+  gap: 0.5rem; /* gap-2 */
+  margin-top: 1.5rem; /* mt-6 */
+  padding: 0.5rem 1.25rem; /* py-2 px-5 */
+  border: 1px solid var(--gold);
+  border-radius: 9999px; /* rounded-full */
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--gold);
+  transition:
+    color 150ms,
+    background-color 150ms; /* transition */
+}
+.hero__btn:hover {
+  background-color: var(--gold); /* hover:bg-[#e6c874] */
+  color: var(--green); /* hover:text-[#002D25] */
+}
+
+.hero__icon {
+  width: 1rem; /* size-4 */
+  height: 1rem;
+  flex-shrink: 0; /* shrink-0 */
+}
+
+/* ---------- Tablet ឡើងទៅ (md: = 768px) ---------- */
+@media (min-width: 768px) {
+  .hero__img {
+    width: 60%;
+  } /* md:w-3/5 */
+
+  .hero__overlay {
+    /* md:bg-transparent + gradient */
+    background-color: transparent;
+    background-image: linear-gradient(
+      90deg,
+      var(--green) 40%,
+      rgba(0, 45, 37, 0.6) 60%,
+      transparent 85%
+    );
+  }
+
+  .hero__inner {
+    min-height: 340px; /* md:min-h-[340px] */
+    padding: 2rem 5%; /* md:py-8 md:px-[5%] */
+  }
+  .hero__title {
+    font-size: 2.25rem;
+  } /* md:text-4xl */
+  .hero__km {
+    font-size: 1.5rem;
+  } /* md:text-2xl */
+  .hero__desc {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  } /* md:text-base */
+}
+
+/* ---------- Desktop (lg: = 1024px) ---------- */
+@media (min-width: 1024px) {
+  .hero__inner {
+    min-height: 400px;
+  } /* lg:min-h-[400px] */
+}
+
+/* card */
+.card {
+  /* transition duration-300 ease-out */
+  transition-property:
+    color, background-color, border-color, opacity, box-shadow, transform;
+  transition-duration: 300ms;
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+.card:hover {
+  /* hover:-translate-y-1.5 */
+  transform: translateY(-6px);
+
+  /* hover:shadow-xl hover:shadow-black/30 */
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.3),
+    0 8px 10px -6px rgba(0, 0, 0, 0.3);
+}
