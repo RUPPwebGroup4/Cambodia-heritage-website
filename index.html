@@ -5,6 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
     <title>Cambodia Heritage website</title>
 </head>
 
@@ -208,7 +209,7 @@
                 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
                         <div class="h-40 overflow-hidden bg-gradient-to-b from-sky-400 to-emerald-800">
                             <img src="/public/img/angkorwatFeature.png" alt="Angkor Wat"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                                class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
                                 onerror="this.remove()" />
                         </div>
                         <div class="p-4 flex-1 flex flex-col">
@@ -225,7 +226,7 @@
                 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
                         <div class="h-40 overflow-hidden bg-gradient-to-b from-sky-500 to-amber-800">
                             <img src="/public/img/preahvihearFeature.png" alt="Preah Vihear"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                                class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
                                 onerror="this.remove()" />
                         </div>
                         <div class="p-4 flex-1 flex flex-col">
@@ -242,7 +243,7 @@
                 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
                         <div class="h-40 overflow-hidden bg-gradient-to-b from-sky-300 to-stone-600">
                             <img src="/public/img/bayonFeature.png" alt="Bayon"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                                class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
                                 onerror="this.remove()" />
                         </div>
                         <div class="p-4 flex-1 flex flex-col">
@@ -259,7 +260,7 @@
                 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
                         <div class="h-40 overflow-hidden bg-gradient-to-b from-sky-400 to-green-800">
                             <img src="/public/img/kohkerFeature.png" alt="Koh Ker"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                                class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
                                 onerror="this.remove()" />
                         </div>
                         <div class="p-4 flex-1 flex flex-col">
@@ -285,34 +286,67 @@
           <h3 class="font-display text-xl font-bold">Cambodian Culture</h3>
           <p class="font-khmer text-sm text-gold">វប្បធម៌ខ្មែរ</p>
           <p class="text-xs text-jungle/80 mt-1 leading-relaxed">From classical dance, traditional music, cuisine, festivals to handicrafts — Cambodian culture is a living heritage that continues to inspire the world.</p>
-          <a href="#" class="inline-block mt-2 text-xs border border-jungle/40 rounded px-3 py-1 hover:bg-jungle hover:text-white transition">Explore Culture →</a>
+          <a href="#" class="inline-block mt-2 text-xs border border-jungle/40 rounded px-3 py-1 hover:bg-[#002D25] hover:text-white transition">Explore Culture →</a>
         </div>
       </div>
 
       <!-- Category tiles (still need to fix the hover effect and icon/maybe change to image also footer and fixed header) -->
       <div class="grid grid-cols-3 gap-2">
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Traditional Dance</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/traditionalDance.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Traditional Dance</span>
         </a>
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Khmer Cuisine</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/cuisine.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Khmer Cuisine</span>
         </a>
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Festivals</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/festivals.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Festivals</span>
         </a>
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Handicrafts</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/handicraft.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Handicrafts</span>
         </a>
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Music</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/music.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Music</span>
         </a>
-        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-jungle hover:text-white transition">
-          <span class="text-gold text-xl">✦</span><span class="text-[10px] text-center">Religion</span>
+        <a href="#" class="bg-paper border border-jungle/10 rounded flex flex-col items-center justify-center gap-1 py-3 hover:bg-[#002D25] hover:text-white transition">
+          <div class="text-gold text-xl"> <img src="/public/img/religion.png" alt="" class="w-[45px] object-cover"> </div><span class="text-[10px] text-center">Religion</span>
         </a>
       </div>
     </div>
   </section>
+  <!-- Footer -->
+  <footer class="bg-[#002D25] text-white">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+      <div class="flex items-center gap-3">
+        <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon" class="size-8 md:size-10 shrink-0 object-contain">   
+        <div>
+          <p class="font-semibold text-[#e6c874]">Cambodia Culture &amp; Heritage</p>
+          <p class="font-khmer text-[#e6c874] text-[11px]">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+        </div>
+      </div>
+
+      <div class="text-center text-white/70">
+        <p>Preserving our past, inspiring our future.</p>
+        <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+      </div>
+
+      <div class="flex items-center gap-4 text-white/70">
+        <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]"> <img src="/public/img/facebook-svgrepo-com.png" alt="Facebook" class="size-5"> </a>
+        <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]"> <img src="/public/img/instagram-svgrepo-com.png" alt="Instagram" class="size-5"> </a>
+        <span>© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
     </main>
+    <!-- Lightbox -->
+<div id="lightbox"
+     class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+     role="dialog" aria-modal="true" aria-label="Image preview">
+  <button id="lightbox-close" aria-label="Close"
+          class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold">&times;</button>
+  <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+</div>
+ <!-- linked javascript file -->
+<script src="/js/main.js"></script>
 </body>
 
 </html>
