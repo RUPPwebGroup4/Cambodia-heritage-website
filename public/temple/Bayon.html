@@ -11,7 +11,7 @@
   <body>
     <main>
       <!-- header section -->
-      <header class="site-header">
+      <header class="site-header sticky top-0 z-40 bg-[#002D25] shadow-md">
         <div class="header-inner">
           <!-- Logo + title -->
           <a href="/index.html" class="brand">
@@ -28,11 +28,11 @@
 
           <!-- Nav links (hidden on mobile) -->
           <nav class="main-nav">
-            <a href="/index.html" class="nav-link nav-link-active">Home</a>
+            <a href="/index.html" class="nav-home">Home</a>
 
             <!-- Heritage dropdown -->
-            <div class="dropdown">
-              <button type="button" class="dropdown-btn" aria-haspopup="true">
+            <div class="dropdown nav-link-active">
+              <button type="button" class="dropdown-btn " aria-haspopup="true">
                 Heritage
                 <svg
                   class="dropdown-arrow"
@@ -47,12 +47,12 @@
 
               <div class="dropdown-wrap">
                 <ul class="dropdown-menu">
-                  <li><a href="#">Angkor Wat</a></li>
+                  <li><a href="/public/temple/angkor-wat.html">Angkor Wat</a></li>
                   <li><a href="#">Preah Vihear</a></li>
-                  <li><a href="#">Bayon</a></li>
-                  <li><a href="./public/temple/chiso.html">chiso</a></li>
+                  <li><a href="/public/temple/Bayon.html">Bayon</a></li>
+                  <li><a href="/public/temple/chiso.html">chiso</a></li>
                   <li>
-                    <a href="./public/temple/bonteay-chma.html">bonteay chma</a>
+                    <a href="#">kohker</a>
                   </li>
                   <li class="menu-footer">
                     <a href="#">View all temples →</a>
@@ -61,7 +61,7 @@
               </div>
             </div>
 
-            <a href="#" class="nav-link">Culture</a>
+            <a href="/public/culture/cultureExplore.html" class="nav-link">Culture</a>
             <a href="about.html" class="nav-link">About</a>
           </nav>
 
@@ -105,7 +105,7 @@
               The temple of a thousand smiling stone faces, at the heart of
               Angkor Thom.
             </p>
-            <a class="hero__btn" href="#">
+            <a class="hero__btn" href="/index.html">
               Home
               <svg
                 class="hero__icon"

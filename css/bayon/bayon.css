@@ -92,6 +92,9 @@ svg {
   padding-bottom: 4px;
   color: var(--gold);
 }
+.nav-home:hover {
+  color: var(--gold);
+}
 
 /* ===== Dropdown ===== */
 .dropdown {
@@ -144,6 +147,7 @@ svg {
 }
 
 .dropdown-menu {
+  color: #fff;
   width: 192px;
   overflow: hidden;
   padding: 8px 0;
