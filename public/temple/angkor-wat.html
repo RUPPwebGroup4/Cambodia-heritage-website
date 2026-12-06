@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Angkor wat temple
+    </title>
+</head>
+<body>
+    <header class="bg-[#002D25] text-white">
+            <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+                <!-- Logo + title -->
+                <a href="/index.html" class="flex items-center gap-3 shrink-0">
+                    <img src="./public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                        class="size-12 md:size-14 shrink-0 object-contain">
+                    <div class="leading-tight">
+                        <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+                            Cambodian Culture & Heritage
+                        </h3>
+                        <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+                            វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Nav links (hidden on mobile) -->
+                <nav class="hidden md:flex items-center gap-8 text-sm">
+                    <a href="/index.html" class="border-b border-[#e6c874] pb-1 text-[#e6c874]">Home</a>
+
+                    <!-- Heritage dropdown -->
+                    <div class="group relative">
+                        <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition"
+                            aria-haspopup="true">
+                            Heritage
+                            <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </button>
+
+                        <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+                        <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+                            <ul
+                                class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+                                <li><a href="./angkor-wat.html" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                                        Wat</a></li>
+                                <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                                        Vihear</a></li>
+                                <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+                                </li>
+                                <li><a href="./public/temple/chiso.html" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        chiso</a></li>
+                                <li><a href="./public/temple/bonteay-chma.html" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li>
+                                <li class="mt-1 border-t border-white/10 pt-1">
+                                    <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                                        temples →</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <a href="#" class="hover:text-[#e6c874] transition">Culture</a>
+                    <a href="about.html" class="hover:text-[#e6c874] transition">About</a>
+                </nav>
+
+                <!-- Search -->
+                <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+                    <input type="text" name="search" placeholder="Search temples..."
+                        class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+                    <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                </div>
+
+                <!-- Language -->
+                <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+            </div>
+        </header>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkor Wat | Cambodian Heritage</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --green: #073d2c;
+            --gold: #d4aa45;
+            --cream: #fbf8ef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px;
+            background: #e9e7dc;
+            font-family: "DM Sans", Arial, sans-serif;
+            color: #26342c;
+        }
+
+        .page {
+            max-width: 1080px;
+            margin: auto;
+            background: var(--cream);
+            border: 1px solid #e4ddc9;
+            box-shadow: 0 12px 35px #1b2c201c;
+            overflow: hidden;
+        }
+
+        .topline {
+            height: 7px;
+            background: linear-gradient(90deg, var(--green), var(--gold), var(--green));
+        }
+
+        /* HERO SECTION */
+        .main-layout {
+            padding: 24px 26px 18px;
+            display: grid;
+            grid-template-columns: 2.2fr .9fr;
+            gap: 18px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 285px;
+            object-fit: cover;
+            border-radius: 9px;
+        }
+
+        /* QUICK FACTS */
+        .quick-facts {
+            background: var(--green);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .quick-facts h2 {
+            color: #f2d17b;
+            font-family: "Playfair Display", serif;
+            margin-top: 0;
+        }
+
+        .fact {
+            display: flex;
+            gap: 10px;
+            margin: 12px 0;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .fact strong {
+            display: block;
+            color: #e9c86f;
+        }
+
+        .map-link,
+        .visit-button {
+            display: inline-block;
+            text-decoration: none;
+            color: #f8e7b2;
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+            padding: 9px 14px;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .map-link:hover,
+        .visit-button:hover {
+            background: var(--gold);
+            color: var(--green);
+        }
+
+        /* CONTENT */
+        .content {
+            padding: 0 26px 20px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-family: "Playfair Display", serif;
+            color: var(--green);
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .section-title::before {
+            content: "✦ ";
+            color: var(--gold);
+        }
+
+        p {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #465148;
+        }
+
+        .relief-image,
+        .history-image {
+            width: 100%;
+            height: 175px;
+            object-fit: cover;
+            border-radius: 7px;
+        }
+
+        /* HISTORY */
+        .history-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            font-size: 12px;
+        }
+
+        .features li {
+            margin: 8px 0;
+        }
+
+        .features li::before {
+            content: "✓";
+            background: var(--green);
+            color: white;
+            border-radius: 50%;
+            padding: 2px 5px;
+            margin-right: 8px;
+        }
+
+        /* GALLERY */
+        .gallery {
+            margin: 25px 0;
+        }
+
+        .gallery-heading {
+            text-align: center;
+            color: var(--green);
+            font-family: "Playfair Display", serif;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 145px;
+            object-fit: cover;
+            border-radius: 7px;
+            transition: .3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: translateY(-4px);
+        }
+
+        /* VISITOR INFORMATION */
+        .visitor {
+            background: #edf0e3;
+            border-radius: 9px;
+            padding: 16px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1.2fr auto;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .visitor h2 {
+            grid-column: 1 / -1;
+            font-family: "Playfair Display", serif;
+            color: var(--green);
+            font-size: 19px;
+            margin: 0;
+        }
+
+        .visitor-item {
+            font-size: 11px;
+            line-height: 1.5;
+        }
+
+        .visitor-item strong {
+            display: block;
+            color: var(--green);
+        }
+
+        .visit-button {
+            background: var(--green);
+            color: white;
+            white-space: nowrap;
+            margin: 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--green);
+            color: #f7e9bd;
+            padding: 18px 26px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            font-size: 10px;
+        }
+
+        .brand {
+            font-family: "Playfair Display", serif;
+            color: #f0ce72;
+            font-size: 15px;
+        }
+
+        .brand small {
+            display: block;
+            font-family: Arial, sans-serif;
+            color: white;
+            font-size: 10px;
+        }
+
+        .footer-center {
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 700px) {
+            body {
+                padding: 0;
+            }
+
+            .main-layout,
+            .intro-grid,
+            .history-grid {
+                grid-template-columns: 1fr;
+                padding: 15px;
+            }
+
+            .content {
+                padding: 0 15px 15px;
+            }
+
+            .hero-image {
+                height: 230px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-grid img {
+                height: 130px;
+            }
+
+            .visitor {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 390px) {
+            .visitor {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="topline"></div>
+
+    <!-- HERO SECTION -->
+    <section class="main-layout">
+
+        <img class="hero-image"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_SiemReap_Cambodia_Ankor-Wat-01.jpg?width=1400"
+        alt="Angkor Wat Temple">
+
+        <!-- QUICK FACTS -->
+        <aside class="quick-facts">
+
+            <h2>♜ Quick Facts</h2>
+
+            <div class="fact">
+                <span>📍</span>
+                <div>
+                    <strong>Location:</strong>
+                    Siem Reap Province, Cambodia
+                </div>
+            </div>
+
+            <div class="fact">
+                <span>▦</span>
+                <div>
+                    <strong>Construction Period:</strong>
+                    12th Century (1113–1150)
+                </div>
+            </div>
+
+            <div class="fact">
+                <span>♟</span>
+                <div>
+                    <strong>Built By:</strong>
+                    King Suryavarman II
+                </div>
+            </div>
+
+            <div class="fact">
+                <span>♜</span>
+                <div>
+                    <strong>Architectural Style:</strong>
+                    Khmer Classic
+                </div>
+            </div>
+
+            <a class="map-link"
+            href="https://www.google.com/maps/search/?api=1&query=Angkor+Wat+Cambodia"
+            target="_blank">
+                ⌖ View on Map ↗
+            </a>
+
+        </aside>
+    </section>
+
+    <div class="content">
+
+        <!-- ABOUT ANGKOR WAT -->
+        <section class="intro-grid">
+
+            <div>
+                <h2 class="section-title">About Angkor Wat</h2>
+
+                <p>
+                    Angkor Wat is the largest religious monument
+                    in the world, built in the 12th century during
+                    the Khmer Empire. Originally dedicated to
+                    Vishnu, it later became a Buddhist temple.
+                    The temple is famous for its grand architecture,
+                    intricate bas-reliefs, and perfect symmetry,
+                    representing the cosmic mountain.
+                </p>
+            </div>
+
+            <img class="relief-image"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/004_Cloister_at_Angkor_Wat,_Cambodia.jpg?width=900"
+            alt="Angkor Wat carvings">
+
+        </section>
+
+        <!-- HISTORY -->
+        <section class="history-grid">
+
+            <img class="history-image"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Main_building_of_Angkor_Wat_temple.jpg?width=900"
+            alt="Angkor Wat architecture">
+
+            <div>
+
+                <h2 class="section-title">
+                    History and Architecture
+                </h2>
+
+                <p>
+                    Constructed in the early 12th century by
+                    King Suryavarman II, Angkor Wat was originally
+                    a Hindu temple dedicated to Vishnu. Later,
+                    it transformed into a Buddhist temple.
+                    The temple features five towering central
+                    towers, surrounded by moats, galleries,
+                    and detailed stone carvings depicting myths,
+                    battles, and daily life in the Khmer Empire.
+                </p>
+
+                <ul class="features">
+                    <li>Five central towers</li>
+                    <li>Intricate bas-reliefs</li>
+                    <li>Symbol of the Khmer Empire</li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery">
+
+            <h2 class="gallery-heading">Gallery</h2>
+
+            <div class="gallery-grid">
+
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_(9709601352).jpg?width=650"
+                alt="Angkor Wat view">
+
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_Innenbereich_01.jpg?width=650"
+                alt="Temple interior">
+
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_tower.jpg?width=650"
+                alt="Angkor Wat tower">
+
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Temple,_Siem_Reap.jpg?width=650"
+                alt="Angkor temple aerial view">
+
+            </div>
+        </section>
+
+        <!-- VISITOR INFORMATION -->
+        <section class="visitor">
+
+            <h2>♟ Visitor Information</h2>
+
+            <div class="visitor-item">
+                <strong>◷ Best Time to Visit:</strong>
+                November – February
+            </div>
+
+            <div class="visitor-item">
+                <strong>★ Highlights:</strong>
+                Sunrise, Architecture, History
+            </div>
+
+            <div class="visitor-item">
+                <strong>➤ How to Get There:</strong>
+                By car, bus or tuk-tuk to Siem Reap
+            </div>
+
+            <a class="visit-button"
+            href="https://www.angkorenterprise.gov.kh/"
+            target="_blank">
+                Plan Your Visit →
+            </a>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="brand">
+            ♜ Cambodian Culture &amp; Heritage
+            <small>កម្ពុជា និងបេតិកភណ្ឌវប្បធម៌</small>
+        </div>
+
+        <div class="footer-center">
+            Preserving our past · Inspiring our future
+            <br>
+            www.khmerheritage.com · @khmerheritage
+        </div>
+
+        <div class="social">
+            f ◎ ▣
+        </div>
+
+        <div>
+            © 2026 Cambodian Culture &amp; Heritage
+        </div>
+
+    </footer>
+
+</div>
+
+
+
+
+
+</body>
+</html> 
+ 
+ 
+ 
+ 
+ 
+ <!-- header section -->
+        
