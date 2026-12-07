@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/bayon/bayon.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <main>
+      <!-- header section -->
+      <header class="site-header sticky top-0 z-40 bg-[#002D25] shadow-md">
+        <div class="header-inner">
+          <!-- Logo + title -->
+          <a href="/index.html" class="brand">
+            <img
+              src="/public/img/angkorIconTRAN.png"
+              alt="Angkor Wat icon"
+              class="brand-logo"
+            />
+            <div class="brand-text">
+              <h3 class="brand-title">Cambodian Culture &amp; Heritage</h3>
+              <p class="brand-subtitle">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+            </div>
+          </a>
+
+          <!-- Nav links (hidden on mobile) -->
+          <nav class="main-nav">
+            <a href="/index.html" class="nav-home">Home</a>
+
+            <!-- Heritage dropdown -->
+            <div class="dropdown nav-link-active">
+              <button type="button" class="dropdown-btn " aria-haspopup="true">
+                Heritage
+                <svg
+                  class="dropdown-arrow"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+
+              <div class="dropdown-wrap">
+                <ul class="dropdown-menu">
+                  <li><a href="/public/temple/angkor-wat.html">Angkor Wat</a></li>
+                  <li><a href="#">Preah Vihear</a></li>
+                  <li><a href="/public/temple/Bayon.html">Bayon</a></li>
+                  <li><a href="/public/temple/chiso.html">chiso</a></li>
+                  <li>
+                    <a href="#">kohker</a>
+                  </li>
+                  <li class="menu-footer">
+                    <a href="#">View all temples →</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <a href="/public/culture/cultureExplore.html" class="nav-link">Culture</a>
+            <a href="about.html" class="nav-link">About</a>
+          </nav>
+
+          <!-- Search -->
+          <div class="search-box">
+            <input type="text" name="search" placeholder="Search temples..." />
+            <svg
+              class="search-icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+          </div>
+
+          <!-- Language -->
+          <p class="lang">KH | EN</p>
+        </div>
+      </header>
+
+      <!--Hero-->
+      <section class="hero">
+        <img
+          class="hero__img"
+          src="/public/img/bayon/B1.jpg"
+          alt="Angkor Wat at sunset"
+        />
+
+        <!-- ស្រទាប់ពណ៌បៃតងស្រអាប់ -->
+        <div class="hero__overlay"></div>
+
+        <div class="hero__inner">
+          <div class="hero__content">
+            <p class="hero__welcome">WELCOME TO</p>
+            <h1 class="hero__title">Bayon Tample</h1>
+            <p class="hero__km">ស្វាគមន៍មកកាន់បាយ័ន</p>
+            <p class="hero__desc">
+              The temple of a thousand smiling stone faces, at the heart of
+              Angkor Thom.
+            </p>
+            <a class="hero__btn" href="/index.html">
+              Home
+              <svg
+                class="hero__icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="page">
+        <div class="main">
+          <div class="main-left">
+            <section class="main-left-pic1">
+              <img
+                class="main-photo"
+                src="/public/img/bayon/B2.jpg"
+                alt="Bayon Temple towers under a blue sky"
+              />
+              <h2 class="title">About Bayon</h2>
+              <p>
+                Bayon is a Buddhist temple built at the end of the 12th century
+                and the start of the 13th century. It stands at the center of
+                Angkor Thom and is best known for its towers carved with large
+                smiling faces.
+              </p>
+            </section>
+
+            <section class="history">
+              <img
+                src="/public/img/bayon/B3.jpg"
+                alt="Close-up of a carved stone face"
+              />
+              <div>
+                <h2 class="title">History and Architecture</h2>
+                <p>
+                  Bayon was built during the reign of King Jayavarman VII. Its
+                  towers carry hundreds of calm faces looking in every
+                  direction, and its galleries show scenes of history and daily
+                  life.
+                </p>
+                <ul class="checklist">
+                  <li>Towers with giant smiling faces</li>
+                  <li>Bas-reliefs of daily life and battles</li>
+                  <li>Built by King Jayavarman VII</li>
+                </ul>
+              </div>
+              <!-- <img src="/public/img/bayon/B9.webp" alt="" /> -->
+            </section>
+          </div>
+
+          <aside class="facts">
+            <h2>Quick Facts</h2>
+            <dl>
+              <dt>📍 Location</dt>
+              <dd>Angkor Thom, Siem Reap Province</dd>
+              <dt>📅 Construction Period</dt>
+              <dd>Late 12th – early 13th Century</dd>
+              <dt>👑 Built by</dt>
+              <dd>King Jayavarman VII</dd>
+              <dt>🏛️ Architectural Style</dt>
+              <dd>Bayon Style</dd>
+            </dl>
+            <a
+              class="btn-outline"
+              href="https://www.google.com/maps/search/?api=1&query=Bayon+Temple+Siem+Reap"
+              >View on Map</a
+            >
+          </aside>
+        </div>
+        <!-- 4. GALLERY -->
+        <section id="galleries" class="gallery">
+          <h2 class="title center">Gallery</h2>
+          <div class="gallery-grid">
+            <img
+              class="card card:hover"
+              src="/public/img/bayon/B4.jpg"
+              alt="Stone face close-up"
+            />
+            <img
+              class="card card:hover"
+              src="/public/img/bayon/B5.jpg"
+              alt="Face towers of Bayon"
+            />
+            <img
+              class="card card:hover"
+              src="/public/img/bayon/B6.jpg"
+              alt="Stone corridor leading to a tower"
+            />
+            <img
+              class="card card:hover"
+              src="/public/img/bayon/B7.jpg"
+              alt="Bayon Temple overview"
+            />
+          </div>
+        </section>
+
+        <section class="visit">
+          <h2>Visitor Information</h2>
+          <div class="visit-grid">
+            <p><strong>Best Time to Visit</strong><br />November – February</p>
+            <p>
+              <strong>Highlights</strong><br />Stone faces, Bas-reliefs,
+              Corridors
+            </p>
+            <p>
+              <strong>How to Get There</strong><br />From Siem Reap by tuk-tuk,
+              bike or car
+            </p>
+            <a class="btn-solid" href="#">Plan Your Visit</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="bg-[#002D25] text-white">
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="/public/img/angkorIconTRAN.png"
+            alt="Angkor Wat icon"
+            class="size-8 md:size-10 shrink-0 object-contain"
+          />
+          <div>
+            <p class="font-semibold text-[#e6c874]">
+              Cambodia Culture &amp; Heritage
+            </p>
+            <p class="font-khmer text-[#e6c874] text-[11px]">
+              វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+            </p>
+          </div>
+        </div>
+
+        <div class="text-center text-white/70">
+          <p>Preserving our past, inspiring our future.</p>
+          <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+        </div>
+
+        <div class="flex items-center gap-4 text-white/70">
+          <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]">
+            <img
+              src="/public/img/facebook-svgrepo-com.png"
+              alt="Facebook"
+              class="size-5"
+            />
+          </a>
+          <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]">
+            <img
+              src="/public/img/instagram-svgrepo-com.png"
+              alt="Instagram"
+              class="size-5"
+            />
+          </a>
+          <span
+            >© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- Lightbox -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image preview"
+    >
+      <button
+        id="lightbox-close"
+        aria-label="Close"
+        class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold"
+      >
+        &times;
+      </button>
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-w-full max-h-full object-contain rounded"
+      />
+    </div>
+
+    <script src="/js/main.js"></script>
+  </body>
+</html>

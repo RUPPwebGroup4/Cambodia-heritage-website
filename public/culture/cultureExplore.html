@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cambodian Culture | Cambodia Culture & Heritage</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600&family=Noto+Serif+Khmer:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            body: ['Inter', '"Noto Sans Khmer"', 'sans-serif'],
+            khmer: ['"Noto Serif Khmer"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-[#F6F3EA] font-body text-[#002D25]">
+
+  <header class="bg-[#002D25] text-white sticky top-0 z-40 bg-[#002D25] shadow-md">
+    <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+      <!-- Logo + title -->
+      <a href="/index.html" class="flex items-center gap-3 shrink-0">
+        <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+          class="size-12 md:size-14 shrink-0 object-contain">
+        <div class="leading-tight">
+          <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+            Cambodian Culture & Heritage
+          </h3>
+          <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+            វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+          </p>
+        </div>
+      </a>
+
+      <!-- Nav links (hidden on mobile) -->
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="/index.html" class="hover:text-[#e6c874] transition">Home</a>
+
+        <!-- Heritage dropdown -->
+        <div class="group relative">
+          <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition" aria-haspopup="true">
+            Heritage
+            <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+              fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+
+          <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+          <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+            <ul class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+              <li><a href="/public/temple/angkor-wat.html"
+                  class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                  Wat</a></li>
+              <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                  Vihear</a></li>
+              <li><a href="/public/temple/Bayon.html"
+                  class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+              </li>
+              <li><a href="./public/temple/chiso.html" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                  chiso</a></li>
+              <!-- <li><a href="./public/temple/bonteay-chma.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li> -->
+              <li class="mt-1 border-t border-white/10 pt-1">
+                <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                  temples →</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <a href="/public/culture/cultureExplore.html" class="hover:text-[#e6c874] transition border-b border-[#e6c874] pb-1 text-[#e6c874]">Culture</a>
+        <a href="/public/about.html" class="hover:text-[#e6c874] transition">About</a>
+      </nav>
+
+      <!-- Search -->
+      <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+        <input type="text" name="search" placeholder="Search temples..."
+          class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+        <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+      </div>
+
+      <!-- Language -->
+      <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+    </div>
+  </header>
+
+  <!-- Page title -->
+  <section class="max-w-6xl mx-auto px-6 pt-12 pb-6">
+    <div class="flex items-center gap-4">
+      <span class="flex-1 h-px bg-[#E2C978]"></span>
+      <div class="text-center">
+        <h1 class="font-display text-4xl font-bold">Cambodian Culture</h1>
+        <p class="font-khmer text-sm">វប្បធម៌ខ្មែរ</p>
+      </div>
+      <span class="flex-1 h-px bg-[#E2C978]"></span>
+    </div>
+    <p class="text-center text-sm text-[#002D25]/75 max-w-xl mx-auto mt-4 leading-relaxed">
+      A living heritage of dance, food, festivals, craft, music and faith that continues to shape Cambodia today.
+    </p>
+  </section>
+
+  <!-- Jump links -->
+  <nav class="sticky top-16 z-30 bg-[#F6F3EA]/95 backdrop-blur border-y border-[#002D25]/10">
+    <ul class="max-w-6xl mx-auto px-6 py-3 flex gap-2 overflow-x-auto">
+      <li><a href="#dance"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Traditional
+          Dance</a></li>
+      <li><a href="#cuisine"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Khmer
+          Cuisine</a></li>
+      <li><a href="#festivals"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Festivals</a>
+      </li>
+      <li><a href="#handicrafts"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Handicrafts</a>
+      </li>
+      <li><a href="#music"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Music</a>
+      </li>
+      <li><a href="#religion"
+          class="whitespace-nowrap inline-block text-xs border border-[#002D25]/20 rounded-full px-4 py-1.5 hover:bg-[#002D25] hover:text-white transition">Religion</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Sections -->
+  <main class="max-w-6xl mx-auto px-6 py-10 space-y-6">
+
+    <article id="dance"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25]">
+        <img src="/public/img/danceFeature.png" alt="Traditional Dance"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Traditional Dance</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">របាំប្រពៃណី</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">Classical Apsara dance tells stories from the
+          Reamker through slow, precise hand gestures and elaborate costumes. Folk dances celebrate harvests and village
+          life.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+    <article id="cuisine"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25] md:order-2">
+        <img src="/public/img/cuisineFeature.png" alt="Khmer Cuisine"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Khmer Cuisine</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">ម្ហូបខ្មែរ</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">Balanced, fresh and aromatic. Fish amok, lok lak
+          and samlor korko show how herbs, prahok and kroeung paste shape Khmer flavor.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+    <article id="festivals"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25]">
+        <img src="/public/img/festivalFeature.png" alt="Festivals"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Festivals</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">ពិធីបុណ្យ</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">Khmer New Year, Pchum Ben and the Water Festival
+          mark the seasons and bring families and communities together.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+    <article id="handicrafts"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25] md:order-2">
+        <img src="/public/img/craftFeature.png" alt="Handicrafts"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Handicrafts</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">សិប្បកម្ម</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">Silk weaving, silver work, stone carving and
+          basketry are skills passed from generation to generation.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+    <article id="music"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25]">
+        <img src="/public/img/musicFeature.png" alt="Music"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Music</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">តន្ត្រី</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">The Pinpeat orchestra accompanies royal
+          ceremonies and dance, while the chapei dong veng carries sung stories and proverbs.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+    <article id="religion"
+      class="group scroll-mt-32 grid md:grid-cols-2 rounded-md overflow-hidden bg-[#002D25] text-white transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+      <div class="h-64 md:h-auto overflow-hidden bg-gradient-to-br from-emerald-800 to-[#002D25] md:order-2">
+        <img src="/public/img/religionFeature.png" alt="Religion"
+          class="w-full h-full object-cover cursor-zoom-in transition duration-500 group-hover:scale-105"
+          onerror="this.remove()" />
+      </div>
+      <div class="p-6 md:p-10 flex flex-col justify-center">
+        <h2 class="font-display text-3xl font-bold">Religion</h2>
+        <p class="font-khmer text-[#E2C978] mt-1">សាសនា</p>
+        <p class="text-sm text-white/80 leading-relaxed mt-4 max-w-md">Theravada Buddhism shapes daily life, ceremonies
+          and architecture, blended with older traditions of spirit worship.</p>
+        <a href="#"
+          class="self-start inline-block text-sm text-[#E2C978] mt-5 transition group-hover:translate-x-1">Learn More
+          →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#001F19] text-white">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+      <div>
+        <p class="font-semibold">Cambodia Culture &amp; Heritage</p>
+        <p class="font-khmer text-[#E2C978] text-[11px]">កេរ្តិ៍ដំណែលវប្បធម៌កម្ពុជា</p>
+      </div>
+      <p class="text-white/70 text-center">Preserving our past, inspiring our future.</p>
+      <p class="text-white/70">© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+    role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" aria-label="Close"
+      class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-[#E2C978]">&times;</button>
+    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+
+      function openLightbox(img) {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      document.addEventListener('click', (e) => {
+        const img = e.target.closest('article img');
+        if (img) openLightbox(img);
+      });
+      lightbox.addEventListener('click', closeLightbox);
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    });
+  </script>
+</body>
+
+</html>
