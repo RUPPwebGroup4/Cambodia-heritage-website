@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traditional Dance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Khmer:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { jade: { 900: '#0b231c', 800: '#10302a', 700: '#173d34' }, gold: { 300: '#e6c677', 400: '#d4a84b', 500: '#c19235', 600: '#a67a28' }, cream: { 50: '#fcf9f2', 100: '#f6efe0', 200: '#eadfc6' } },
+                    fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'], khmer: ['"Noto Serif Khmer"', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .img-ph {
+            background: linear-gradient(135deg, #2a1d10, #6b4a1c 55%, #1c2f28);
+        }
+
+        .img-ph img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-cream-50 font-sans text-stone-700 antialiased">
+    <svg class="hidden" aria-hidden="true">
+        <symbol id="i-lotus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+                d="M12 4c2 3 2 7 0 11-2-4-2-8 0-11zM4 9c4 0 7 2 8 6-4 0-7-2-8-6zM20 9c-4 0-7 2-8 6 4 0 7-2 8-6zM6 19h12" />
+        </symbol>
+        <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3v3M9 8l3-2 3 2v3H9zM6 11h12v4H6zM4 15h16v5H4zM12 15v5" />
+        </symbol>
+        <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="7" r="3" />
+            <circle cx="16" cy="7" r="3" />
+            <path d="M3 20v-3a4 4 0 014-4h2a4 4 0 014 4v3M13 14h4a4 4 0 014 4v2" />
+        </symbol>
+        <symbol id="i-scroll" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 4h11a2 2 0 012 2v1H9M7 4a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7M9 11h7M9 15h5" />
+        </symbol>
+        <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18V6l11-2v12" />
+            <circle cx="6.5" cy="18" r="2.5" />
+            <circle cx="17.5" cy="16" r="2.5" />
+        </symbol>
+        <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M8 4l-5 3 2 4 3-1v10h8V10l3 1 2-4-5-3a4 4 0 01-8 0z" />
+        </symbol>
+        <symbol id="i-mask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 5c5 2 11 2 16 0v7c0 5-4 8-8 8s-8-3-8-8zM8 10h2M14 10h2M9 15c2 1.5 4 1.5 6 0" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" />
+            <circle cx="12" cy="9" r="2.5" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="6" />
+            <path d="M20 20l-4-4" />
+        </symbol>
+    </svg>
+    <main>
+        <!-- header section -->
+        <header class="bg-[#002D25] text-white sticky top-0 z-40 bg-[#002D25] shadow-md">
+            <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+                <!-- Logo + title -->
+                <a href="/index.html" class="flex items-center gap-3 shrink-0">
+                    <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                        class="size-12 md:size-14 shrink-0 object-contain">
+                    <div class="leading-tight">
+                        <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+                            Cambodian Culture & Heritage
+                        </h3>
+                        <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+                            វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Nav links (hidden on mobile) -->
+                <nav class="hidden md:flex items-center gap-8 text-sm">
+                    <a href="/index.html" class="hover:text-[#e6c874] transition ">Home</a>
+
+                    <!-- Heritage dropdown -->
+                    <div class="group relative">
+                        <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition"
+                            aria-haspopup="true">
+                            Heritage
+                            <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </button>
+
+                        <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+                        <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+                            <ul
+                                class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+                                <li><a href="/public/temple/angkor-wat.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                                        Wat</a></li>
+                                <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                                        Vihear</a></li>
+                                <li><a href="/public/temple/Bayon.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+                                </li>
+                                <li><a href="/public/temple/chiso.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        chiso</a></li>
+                                <!-- <li><a href="/public/temple/bonteay-chma.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li> -->
+                                <li class="mt-1 border-t border-white/10 pt-1">
+                                    <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                                        temples →</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <a href="/public/culture/cultureExplore.html"
+                        class="border-b border-[#e6c874] pb-1 text-[#e6c874]">Culture</a>
+                    <a href="about.html" class="hover:text-[#e6c874] transition">About</a>
+                </nav>
+
+                <!-- Search -->
+                <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+                    <input type="text" name="search" placeholder="Search temples..."
+                        class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+                    <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                </div>
+
+                <!-- Language -->
+                <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="relative overflow-hidden bg-jade-900">
+            <div class="img-ph absolute inset-0 opacity-60" aria-hidden="true"><img
+                    src="/public/img/culture/Apsara-dance-Cambodia-1.png" alt="" onerror="this.remove()"
+                    class="object-right"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-jade-900 via-jade-900/80 to-transparent"></div>
+            <div class="relative mx-auto max-w-7xl px-4 pb-16 pt-6 lg:px-8 lg:pb-24">
+                <div class="mt-12 max-w-xl lg:mt-16">
+                    <h1 class="font-serif text-4xl font-semibold uppercase tracking-wide text-gold-400 sm:text-5xl">
+                        Traditional Dance</h1>
+                    <p lang="km" class="mt-3 font-khmer text-3xl font-bold text-gold-300 sm:text-4xl">របាំប្រពៃណី</p>
+                    <div class="my-5 flex items-center gap-2 text-gold-500" aria-hidden="true"><span
+                            class="h-px w-24 bg-gold-500/70"></span><span>◆</span></div>
+                    <p class="max-w-md text-base leading-relaxed text-cream-100 sm:text-lg">Cambodian traditional dance
+                        is a living art that reflects our history, spirituality, and the grace of our ancestors. Each
+                        movement tells a story, preserved for generations.</p>
+                    <a href="/index.html"
+                        class="mt-8 inline-flex items-center gap-2 rounded bg-gold-500 px-6 py-3 font-semibold text-jade-900 transition hover:bg-gold-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-jade-900">
+                        home <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-2 lg:px-8 lg:py-20">
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">The Beauty of Cambodian Dance
+                </h2>
+                <p class="mt-4 max-w-lg leading-relaxed">Rooted in ancient traditions and inspired by spirituality,
+                    Cambodian dance is a sacred art form that has been passed down for centuries. Every gesture,
+                    posture, and costume carries deep meaning, representing stories from mythology, history, and daily
+                    life.</p>
+                <ul class="mt-8 grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-3">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-lotus" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Spiritual Expression</h3>
+                        <p class="mt-1 text-xs leading-snug">Dances are often performed in honor of the gods and to
+                            bring blessings and protection.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-temple" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Cultural Identity</h3>
+                        <p class="mt-1 text-xs leading-snug">A reflection of Cambodia’s pride, history, and royal
+                            heritage.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-people" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Timeless Tradition</h3>
+                        <p class="mt-1 text-xs leading-snug">Preserved for centuries and passed down from one generation
+                            to the next.</p>
+                    </li>
+                </ul>
+            </div>
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/trioDance.png"
+                    alt="Three Apsara dancers in golden costumes before temple carvings" onerror="this.remove()">
+            </figure>
+        </section>
+
+        <!-- Types -->
+        <section id="types" class="bg-cream-100/60 py-14 lg:py-20">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8">
+                <div class="text-center">
+                    <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl"><span class="text-gold-500"
+                            aria-hidden="true">◆ </span>Types of Traditional Dances<span class="text-gold-500"
+                            aria-hidden="true"> ◆</span></h2>
+                    <p class="mt-2 text-sm">Discover the most well-known traditional dances of Cambodia.</p>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-3">
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img
+                                src="/public/img/culture/Cambodia_Classical_Dance_1918-1921.jpg"
+                                alt="Apsara dancer with raised hand" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Apsara Dance</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Robam Tep Apsara (Khmer: របាំទេពអប្សរា) is one of
+                                the traditional dances of the Royal Ballet of Cambodia repertoire. It is performed by
+                                women, sewn into tight-fitting traditional dress, whose graceful, sinuous gestures
+                                are codified to narrate classical myths or religious stories. It is one of the
+                                national symbols of Cambodia.</p>
+                            <a href="https://en.wikipedia.org/wiki/Apsara_Dance"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/ramwong.png"
+                                alt="Group of Robam Tep Apsara dancers" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Romvong</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Romvong (Khmer: រាំវង់, romanized: Roămvǒng)is a
+                                type of Southeast Asian dance where both men and women dance in a circle. It is a
+                                popular folk-dance in Cambodia, Laos, Malaysia, Xishuangbanna (China), and Thailand. It
+                                is a slow round dance continuously moving in a circular manner, and incorporates
+                                graceful hand movements and simple footwork. Both men and women participate in the same
+                                circle.</p>
+                            <a href="https://en.wikipedia.org/wiki/Romvong"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/Trot-Dance.png"
+                                alt="Folk dancers in front of Angkor ruins" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Trot dance</h3>
+                            <p class="mt-2 text-sm leading-relaxed">The Trot dance is the most popular Mon-Khmer
+                                traditional dance usually performed by groups during the Sangkran Khmer New Year
+                                festival.
+                                It is the pantomime of a deer hunt imitating the beings which are called upon to be
+                                attracted to the human realm, one of the fundamental goals of the sacred dances of
+                                Cambodia.</p>
+                            <a href="https://en.wikipedia.org/wiki/Trot_dance"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="mt-8 text-center md:hidden">
+                    <a href="#"
+                        class="inline-flex w-full items-center justify-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">View
+                        All Dances <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-[2fr_3fr] lg:px-8 lg:py-20">
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/apsara-dance-siem-reap.png" alt="Stone bas-relief of apsaras at Angkor" onerror="this.remove()">
+            </figure>
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">History &amp; Meaning <span
+                        class="text-gold-500" aria-hidden="true">◆</span></h2>
+                <p class="mt-4 max-w-2xl leading-relaxed">Cambodian dance dates back to the Angkor Empire (9th–15th
+                    century) and was originally performed in royal courts and religious ceremonies. It was inscribed in
+                    UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity in 2008.</p>
+                <p class="mt-4 max-w-2xl leading-relaxed">Every dance is a combination of art, music, costume, and
+                    storytelling. The movements are based on the Reamker (Cambodian version of the Ramayana) and other
+                    myths, teaching values of kindness, loyalty, courage, and devotion.</p>
+                <ul class="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-scroll" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Ancient Origins</h3>
+                        <p class="mt-1 text-xs leading-snug">Born from the Angkor civilization and royal traditions.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-music" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Live Music</h3>
+                        <p class="mt-1 text-xs leading-snug">Traditional instruments create the soul of the performance.
+                        </p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-shirt" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Exquisite Costumes</h3>
+                        <p class="mt-1 text-xs leading-snug">Intricate costumes and jewelry reflect beauty and heritage.
+                        </p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-mask" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Symbolic Gestures</h3>
+                        <p class="mt-1 text-xs leading-snug">Each gesture has a meaning and tells a story.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="mx-auto max-w-7xl px-4 pb-14 lg:px-8 lg:pb-20">
+            <div
+                class="flex flex-col items-start gap-5 rounded-xl border border-gold-500/50 bg-jade-900 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+                <div class="flex items-center gap-4">
+                    <svg class="hidden h-12 w-12 shrink-0 text-gold-400 sm:block">
+                        <use href="#i-temple" />
+                    </svg>
+                    <div>
+                        <h2 class="font-serif text-2xl font-semibold text-gold-300">Experience the Grace of Our Heritage
+                        </h2>
+                        <p class="mt-1 text-sm text-cream-100">Support and preserve Cambodian traditional dance for
+                            future generations.</p>
+                    </div>
+                </div>
+                <a href="/index.html"
+                    class="inline-flex shrink-0 items-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">Explore
+                    More Heritage <svg class="h-4 w-4">
+                        <use href="#i-arrow" />
+                    </svg></a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-[#002D25] text-white">
+            <div
+                class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                        class="size-8 md:size-10 shrink-0 object-contain">
+                    <div>
+                        <p class="font-semibold text-[#e6c874]">Cambodia Culture &amp; Heritage</p>
+                        <p class="font-khmer text-[#e6c874] text-[11px]">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+                    </div>
+                </div>
+
+                <div class="text-center text-white/70">
+                    <p>Preserving our past, inspiring our future.</p>
+                    <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+                </div>
+
+                <div class="flex items-center gap-4 text-white/70">
+                    <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]"> <img
+                            src="/public/img/facebook-svgrepo-com.png" alt="Facebook" class="size-5"> </a>
+                    <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]"> <img
+                            src="/public/img/instagram-svgrepo-com.png" alt="Instagram" class="size-5"> </a>
+                    <span>© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="lightbox-close" aria-label="Close"
+            class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold">&times;</button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+    </div>
+    <!-- linked javascript file -->
+    <script src="/js/main.js"></script>
+    </main>
+</body>
+
+</html>
