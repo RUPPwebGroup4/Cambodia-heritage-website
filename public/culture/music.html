@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khmer Music</title>
+    <meta name="description"
+        content="From royal pinpeat ensembles and the chapei to golden-era legends like Sinn Sisamouth and today's Khmer rap and pop, explore the sounds of Cambodia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Khmer:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { jade: { 900: '#0b231c', 800: '#10302a', 700: '#173d34' }, gold: { 300: '#e6c677', 400: '#d4a84b', 500: '#c19235', 600: '#a67a28' }, cream: { 50: '#fcf9f2', 100: '#f6efe0', 200: '#eadfc6' } },
+                    fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'], khmer: ['"Noto Serif Khmer"', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .img-ph {
+            background: linear-gradient(135deg, #2a1d10, #6b4a1c 55%, #1c2f28);
+        }
+
+        .img-ph img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-cream-50 font-sans text-stone-700 antialiased">
+    <!-- Icon sprite -->
+    <svg class="hidden" aria-hidden="true">
+        <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3v3M9 8l3-2 3 2v3H9zM6 11h12v4H6zM4 15h16v5H4zM12 15v5" />
+        </symbol>
+        <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18V6l11-2v12" />
+            <circle cx="6.5" cy="18" r="2.5" />
+            <circle cx="17.5" cy="16" r="2.5" />
+        </symbol>
+        <symbol id="i-lotus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+                d="M12 4c2 3 2 7 0 11-2-4-2-8 0-11zM4 9c4 0 7 2 8 6-4 0-7-2-8-6zM20 9c-4 0-7 2-8 6 4 0 7-2 8-6zM6 19h12" />
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 21h15M9 8h6" />
+        </symbol>
+        <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="7" r="3" />
+            <circle cx="16" cy="7" r="3" />
+            <path d="M3 20v-3a4 4 0 014-4h2a4 4 0 014 4v3M13 14h4a4 4 0 014 4v2" />
+        </symbol>
+        <symbol id="i-drum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <ellipse cx="12" cy="8" rx="8" ry="3" />
+            <path d="M4 8v8c0 1.700 3.600 3 8 3s8-1.300 8-3V8M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3M9 2l3 5M15 2l-3 5" />
+        </symbol>
+        <symbol id="i-lute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+                d="M20 3l-7 7M18 5l1 1M13 10a4 4 0 00-5.500.5C5.500 12.500 5 14.500 3.500 16 2 17.500 2.500 20 4 20.500s3-.5 4.500-2 3.500-2 5-4a4 4 0 00-1-4.500z" />
+        </symbol>
+        <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="9" y="3" width="6" height="11" rx="3" />
+            <path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8" />
+        </symbol>
+        <symbol id="i-disc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="2.500" />
+            <path d="M12 3a9 9 0 019 9" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" />
+            <circle cx="12" cy="9" r="2.5" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="6" />
+            <path d="M20 20l-4-4" />
+        </symbol>
+    </svg>
+
+    <!-- header -->
+    <header class="bg-[#002D25] text-white sticky top-0 z-40 bg-[#002D25] shadow-md">
+        <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+            <!-- Logo + title -->
+            <a href="/index.html" class="flex items-center gap-3 shrink-0">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-12 md:size-14 shrink-0 object-contain">
+                <div class="leading-tight">
+                    <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+                        Cambodian Culture & Heritage
+                    </h3>
+                    <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+                        វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+                    </p>
+                </div>
+            </a>
+
+            <!-- Nav links (hidden on mobile) -->
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a href="/index.html" class="hover:text-[#e6c874] transition ">Home</a>
+
+                <!-- Heritage dropdown -->
+                <div class="group relative">
+                    <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition"
+                        aria-haspopup="true">
+                        Heritage
+                        <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                            fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+
+                    <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+                    <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+                        <ul
+                            class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+                            <li><a href="/public/temple/angkor-wat.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                                    Wat</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                                    Vihear</a></li>
+                            <li><a href="/public/temple/Bayon.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+                            </li>
+                            <li><a href="/public/temple/chiso.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                    chiso</a></li>
+                            <!-- <li><a href="/public/temple/bonteay-chma.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li> -->
+                            <li class="mt-1 border-t border-white/10 pt-1">
+                                <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                                    temples →</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/public/culture/cultureExplore.html"
+                    class="border-b border-[#e6c874] pb-1 text-[#e6c874]">Culture</a>
+                <a href="about.html" class="hover:text-[#e6c874] transition">About</a>
+            </nav>
+
+            <!-- Search -->
+            <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+                <input type="text" name="search" placeholder="Search temples..."
+                    class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+                <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                </svg>
+            </div>
+
+            <!-- Language -->
+            <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="relative overflow-hidden bg-jade-900">
+            <div class="img-ph absolute inset-0 opacity-60" aria-hidden="true"><img
+                    src="/public/img/culture/traditional-khmer-music.png" alt="" onerror="this.remove()"
+                    class="object-right"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-jade-900 via-jade-900/80 to-transparent"></div>
+            <div class="relative mx-auto max-w-7xl px-4 pb-16 pt-6 lg:px-8 lg:pb-24">
+                <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-cream-100">
+                    <a href="#" class="hover:text-gold-300">Home</a><span class="text-gold-500">›</span>
+                    <a href="#" class="hover:text-gold-300">Culture</a><span class="text-gold-500">›</span>
+                    <span aria-current="page">Music</span>
+                </nav>
+                <div class="mt-12 max-w-xl lg:mt-16">
+                    <h1 class="font-serif text-4xl font-semibold uppercase tracking-wide text-gold-400 sm:text-5xl">
+                        Music</h1>
+                    <p lang="km" class="mt-3 font-khmer text-3xl font-bold text-gold-300 sm:text-4xl">តន្ត្រី</p>
+                    <div class="my-5 flex items-center gap-2 text-gold-500" aria-hidden="true"><span
+                            class="h-px w-24 bg-gold-500/70"></span><span>◆</span></div>
+                    <p class="max-w-md text-base leading-relaxed text-cream-100 sm:text-lg">From royal court ensembles
+                        to golden-era legends and the new voices of Khmer rap and pop, Cambodian music is the sound of a
+                        nation’s heart.</p>
+                    <a href="#types"
+                        class="mt-8 inline-flex items-center gap-2 rounded bg-gold-500 px-6 py-3 font-semibold text-jade-900 transition hover:bg-gold-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-jade-900">
+                        Explore Music <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sound -->
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-2 lg:px-8 lg:py-20">
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">The Sound of Cambodia</h2>
+                <p class="mt-4 max-w-lg leading-relaxed">Music is part of nearly every moment of Cambodian life, from
+                    temple
+                    ceremonies and weddings to radio hits and street performances. Its melodies carry prayers, love
+                    stories,
+                    and the memory of the people who sang them.</p>
+                <ul class="mt-8 grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-3">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-lotus" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Sacred &amp; Ceremonial</h3>
+                        <p class="mt-1 text-xs leading-snug">Music accompanies royal rites, temple festivals, weddings,
+                            and
+                            dance.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-book" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Storytelling in Song</h3>
+                        <p class="mt-1 text-xs leading-snug">Songs share legends, history, love, and the lessons of
+                            daily
+                            life.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-people" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Living Heritage</h3>
+                        <p class="mt-1 text-xs leading-snug">Each generation keeps old sounds alive while creating new
+                            ones.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/cambodia-culture-art-music-by-ros-sothea.png"
+                    alt="Musicians playing a traditional Cambodian ensemble" onerror="this.remove()">
+            </figure>
+        </section>
+
+        <!-- Types -->
+        <section id="types" class="bg-cream-100/60 py-14 lg:py-20">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8">
+                <div class="text-center">
+                    <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl"><span class="text-gold-500"
+                            aria-hidden="true">◆ </span>Styles of Cambodian Music<span class="text-gold-500"
+                            aria-hidden="true"> ◆</span></h2>
+                    <p class="mt-2 text-sm">Discover the sounds that shape Cambodia, from ancient to modern.</p>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-3">
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/pipeat.png"
+                                alt="Pinpeat orchestra with xylophones and drums" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Pinpeat Ensemble</h3>
+                            <p class="mt-2 text-sm leading-relaxed">The classical orchestra of the royal court and
+                                temples, built around xylophones, gong circles, drums, and oboe. It accompanies royal
+                                ballet, religious rites, and masked theater.</p>
+                            <a href="https://en.wikipedia.org/wiki/Pinpeat"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/chapei-dang-veng.png"
+                                alt="Master playing the chapei dong veng" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Chapei Dong Veng</h3>
+                            <p class="mt-2 text-sm leading-relaxed">A long-necked lute played by a singer who improvises
+                                verses of wisdom, humor, and advice. Master Kong Nay is one of its best-known living
+                                voices.</p>
+                            <a href="https://en.wikipedia.org/wiki/Chapei_dang_veng"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/vanndaOnStage.png"
+                                alt="Cambodian rapper performing on stage" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Modern Pop &amp; Rap</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Khmer rap and pop are growing fast, blending Khmer
+                                lyrics and traditional instruments with hip-hop beats and global sounds. Streaming and
+                                social media carry them far beyond Cambodia.</p>
+                            <ul class="mt-3 flex flex-wrap gap-2 text-xs" aria-label="Popular artists">
+                                <li
+                                    class="rounded-full border border-gold-500/60 bg-cream-100 px-3 py-1 font-medium text-jade-800">
+                                    VannDa</li>
+                                <li
+                                    class="rounded-full border border-gold-500/60 bg-cream-100 px-3 py-1 font-medium text-jade-800">
+                                    Kmeng Khmer</li>
+                                <li
+                                    class="rounded-full border border-gold-500/60 bg-cream-100 px-3 py-1 font-medium text-jade-800">
+                                    Sophia Kao</li>
+                            </ul>
+                            <a href="#new-voices"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Meet
+                                the artists <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="mt-8 text-center md:hidden">
+                    <a href="#"
+                        class="inline-flex w-full items-center justify-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">View
+                        All Styles <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+        <!-- Legends -->
+        <section class="bg-jade-900 py-14 lg:py-20">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8">
+                <div class="text-center">
+                    <h2 class="font-serif text-3xl font-semibold text-gold-300 sm:text-4xl"><span class="text-gold-500"
+                            aria-hidden="true">◆ </span>Legends of the Golden Era<span class="text-gold-500"
+                            aria-hidden="true"> ◆</span></h2>
+                    <p class="mx-auto mt-2 max-w-2xl text-sm text-cream-100">In the 1950s to 1970s, Phnom Penh’s radio
+                        and recording scene made stars of singers whose songs Cambodians still love today.</p>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-3">
+                    <article class="overflow-hidden rounded-lg border border-gold-500/40 bg-jade-800 transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[4/5] transition duration-500 group-hover:scale-105"><img
+                                src="/public/img/culture/Sinn_Sisamouth.png" alt="Portrait of Sinn Sisamouth"
+                                onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-2xl font-bold text-gold-300">Sinn Sisamouth</h3>
+                            <p class="text-xs uppercase tracking-wider text-gold-500">The “King of Khmer Music”</p>
+                            <p class="mt-3 text-sm leading-relaxed text-cream-100">Singer and songwriter of hundreds of
+                                songs, he blended Khmer melodies with Western and Latin styles and remains the most
+                                celebrated voice in Cambodian music. He is believed to have been lost during the Khmer
+                                Rouge era.</p>
+
+                            <a href="https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">About Him <svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                            <a href="https://www.youtube.com/channel/UClNj0OnVBa4MZxUn13AQOxA"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300">His Music YT<svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-gold-500/40 bg-jade-800 transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[4/5] transition duration-500 group-hover:scale-105"><img
+                                src="/public/img/culture/ros-serey-sothea.png" alt="Portrait of Ros Serey Sothea"
+                                onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-2xl font-bold text-gold-300">Ros Serey Sothea</h3>
+                            <p class="text-xs uppercase tracking-wider text-gold-500">The Golden Voice</p>
+                            <p class="mt-3 text-sm leading-relaxed text-cream-100">Known for her powerful, expressive
+                                voice, she became one of the most beloved female singers of her time and often performed
+                                duets with Sinn Sisamouth. Her songs are still sung across generations.</p>
+                            <a href="https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">About Her <svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                            <a href="https://www.youtube.com/@RosSereySotheaOfficial"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300">Her Music YT<svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-gold-500/40 bg-jade-800 transition duration-300 ease-out
+                hover:-translate-y-1.5 hover:shadow-xl hover:shadow-black/30">
+                        <div class="img-ph aspect-[4/5] transition duration-500 group-hover:scale-105"><img
+                                src="/public/img/culture/PenRan.png" alt="Portrait of Pen Ran" onerror="this.remove()">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-2xl font-bold text-gold-300">Pen Ran</h3>
+                            <p class="text-xs uppercase tracking-wider text-gold-500">A Beloved Star of the 1960s</p>
+                            <p class="mt-3 text-sm leading-relaxed text-cream-100">A celebrated singer of the golden
+                                era, admired for her clear voice and graceful style. Her recordings remain treasured
+                                parts of Cambodia’s musical memory.</p>
+                            <a href="https://en.wikipedia.org/wiki/Pen_Ran"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">About Her <svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                            <a href="https://www.youtube.com/@PenRan9846/releases"
+                                class="mt-4 inline-flex text-gold-500 hover:text-gold-300">Her Music YT<svg
+                                    class="h-4 w-4">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- New voices -->
+        <section id="new-voices" class="mx-auto max-w-7xl px-4 py-14 lg:px-8 lg:py-20">
+            <div class="text-center">
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl"><span class="text-gold-500"
+                        aria-hidden="true">◆ </span>New Voices of Khmer Rap &amp; Pop<span class="text-gold-500"
+                        aria-hidden="true"> ◆</span></h2>
+                <p class="mx-auto mt-2 max-w-2xl text-sm">A new generation is bringing Khmer language and heritage to
+                    hip-hop and pop.</p>
+            </div>
+            <div class="mt-10 grid gap-6 md:grid-cols-3">
+                <article class="rounded-lg border border-cream-200 bg-cream-100/60 p-5">
+                    <div class="img-ph mb-4 aspect-[4/3] overflow-hidden rounded"><img
+                            src="/public/img/culture/vannda.png" alt="Rapper VannDa" onerror="this.remove()"></div>
+                    <h3 class="font-serif text-xl font-bold text-jade-800">VannDa</h3>
+                    <p class="text-xs uppercase tracking-wider text-gold-600">Rapper · Singer · Producer</p>
+                    <p class="mt-2 text-sm leading-relaxed">Best known for “Time to Rise”, a track featuring Master Kong
+                        Nay and his chapei. In 2022 its video became the first by a Cambodian artist to reach 100
+                        million YouTube views.</p>
+                    <a href="https://www.youtube.com/channel/UCrmidtzX3ZPVxYRjTI6V6tA"
+                        class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">His Music YT
+                    </a>
+                </article>
+                <article class="rounded-lg border border-cream-200 bg-cream-100/60 p-5">
+                    <div class="img-ph mb-4 aspect-[4/3] overflow-hidden rounded"><img
+                            src="/public/img/culture/khmeng-khmer.png" alt="Pop and hip-hop duo Kmeng Khmer"
+                            onerror="this.remove()"></div>
+                    <h3 class="font-serif text-xl font-bold text-jade-800">Kmeng Khmer</h3>
+                    <p class="text-xs uppercase tracking-wider text-gold-600">Pop &amp; Hip-Hop Duo</p>
+                    <p class="mt-2 text-sm leading-relaxed">The name means “Khmer youth”. The duo was among the first
+                        signed to Baramey Production and is known for the hit “Bonn Phum” and energetic live shows.</p>
+                    <a href="https://www.youtube.com/@kmengkhmer-official"
+                        class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">Their Music YT
+                    </a>
+                </article>
+                <article class="rounded-lg border border-cream-200 bg-cream-100/60 p-5">
+                    <div class="img-ph mb-4 aspect-[4/3] overflow-hidden rounded"><img
+                            src="/public/img/culture/sophia-kao.png" alt="Singer Sophia Kao" onerror="this.remove()">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-jade-800">Sophia Kao</h3>
+                    <p class="text-xs uppercase tracking-wider text-gold-600">R&amp;B &amp; Pop Singer</p>
+                    <p class="mt-2 text-sm leading-relaxed">An emerging R&amp;B and pop singer on the Baramey label who
+                        has collaborated with VannDa, helping bring a modern Khmer sound to a wider audience.</p>
+                    <a href="https://www.youtube.com/c/SophiaKao/featured"
+                        class="mt-4 inline-flex text-gold-500 hover:text-gold-300 mr-4">Her Music YT
+                    </a>
+                </article>
+            </div>
+        </section>
+        <!-- History -->
+        <section class="bg-cream-100/60 py-14 lg:py-20">
+            <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 lg:grid-cols-[2fr_3fr] lg:px-8">
+                <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                    <img src="/public/img/culture/portrait-roneat-aek-musician.png" alt="Stone relief of musicians at Angkor"
+                        onerror="this.remove()">
+                </figure>
+                <div>
+                    <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">History &amp; Meaning <span
+                            class="text-gold-500" aria-hidden="true">◆</span></h2>
+                    <p class="mt-4 max-w-2xl leading-relaxed">Musicians and instruments appear in the stone reliefs of
+                        Angkor, showing how long music has been part of Khmer life. Court, temple, and village
+                        traditions developed side by side, and the radio age of the mid-20th century added a new popular
+                        sound.</p>
+                    <p class="mt-4 max-w-2xl leading-relaxed">Many musicians and recordings were lost during the Khmer
+                        Rouge era. Since then, artists, teachers, and fans have worked to preserve surviving songs and
+                        pass the traditions on to young people.</p>
+                    <ul class="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+                        <li class="text-center">
+                            <span
+                                class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-50 text-gold-600"><svg
+                                    class="h-7 w-7">
+                                    <use href="#i-drum" />
+                                </svg></span>
+                            <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Skor &amp; Roneat</h3>
+                            <p class="mt-1 text-xs leading-snug">Drums and xylophones form the rhythmic heart of
+                                classical ensembles.</p>
+                        </li>
+                        <li class="text-center">
+                            <span
+                                class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-50 text-gold-600"><svg
+                                    class="h-7 w-7">
+                                    <use href="#i-lute" />
+                                </svg></span>
+                            <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Chapei</h3>
+                            <p class="mt-1 text-xs leading-snug">A two-stringed lute that accompanies sung stories and
+                                advice.</p>
+                        </li>
+                        <li class="text-center">
+                            <span
+                                class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-50 text-gold-600"><svg
+                                    class="h-7 w-7">
+                                    <use href="#i-disc" />
+                                </svg></span>
+                            <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Golden Recordings</h3>
+                            <p class="mt-1 text-xs leading-snug">Songs from the 1950s–70s that still shape Cambodian pop
+                                today.</p>
+                        </li>
+                        <li class="text-center">
+                            <span
+                                class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-50 text-gold-600"><svg
+                                    class="h-7 w-7">
+                                    <use href="#i-mic" />
+                                </svg></span>
+                            <h3 class="mt-3 font-serif text-base font-bold text-jade-800">New Generation</h3>
+                            <p class="mt-1 text-xs leading-snug">Young artists mix tradition with hip-hop, R&amp;B, and
+                                pop.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="mx-auto max-w-7xl px-4 py-14 lg:px-8 lg:py-20">
+            <div
+                class="flex flex-col items-start gap-5 rounded-xl border border-gold-500/50 bg-jade-900 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+                <div class="flex items-center gap-4">
+                    <svg class="hidden h-12 w-12 shrink-0 text-gold-400 sm:block">
+                        <use href="#i-music" />
+                    </svg>
+                    <div>
+                        <h2 class="font-serif text-2xl font-semibold text-gold-300">Hear the Heart of Our Heritage</h2>
+                        <p class="mt-1 text-sm text-cream-100">Support and preserve Cambodian music for future
+                            generations.</p>
+                    </div>
+                </div>
+                <a href="/index.html"
+                    class="inline-flex shrink-0 items-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">Explore
+                    More Heritage <svg class="h-4 w-4">
+                        <use href="#i-arrow" />
+                    </svg></a>
+            </div>
+        </section>
+
+
+    </main>
+        <!-- Footer -->
+    <footer class="bg-[#002D25] text-white">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+            <div class="flex items-center gap-3">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-8 md:size-10 shrink-0 object-contain">
+                <div>
+                    <p class="font-semibold text-[#e6c874]">Cambodia Culture &amp; Heritage</p>
+                    <p class="font-khmer text-[#e6c874] text-[11px]">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+                </div>
+            </div>
+
+            <div class="text-center text-white/70">
+                <p>Preserving our past, inspiring our future.</p>
+                <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+            </div>
+
+            <div class="flex items-center gap-4 text-white/70">
+                <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/facebook-svgrepo-com.png" alt="Facebook" class="size-5"> </a>
+                <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/instagram-svgrepo-com.png" alt="Instagram" class="size-5"> </a>
+                <span>© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+    </main>
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="lightbox-close" aria-label="Close"
+            class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold">&times;</button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+    </div>
+    <!-- linked javascript file -->
+    <script src="/js/main.js"></script>
+
+</body>
+
+</html>
