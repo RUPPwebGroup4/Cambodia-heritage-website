@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khmer Handicrafts</title>
+    <meta name="description"
+        content="Cambodian handicrafts are living skills of silk weaving, stone carving, and basketry, handmade by artisans and passed down through generations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Khmer:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { jade: { 900: '#0b231c', 800: '#10302a', 700: '#173d34' }, gold: { 300: '#e6c677', 400: '#d4a84b', 500: '#c19235', 600: '#a67a28' }, cream: { 50: '#fcf9f2', 100: '#f6efe0', 200: '#eadfc6' } },
+                    fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'], khmer: ['"Noto Serif Khmer"', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .img-ph {
+            background: linear-gradient(135deg, #2a1d10, #6b4a1c 55%, #1c2f28);
+        }
+
+        .img-ph img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-cream-50 font-sans text-stone-700 antialiased">
+    <!-- Icon sprite -->
+    <svg class="hidden" aria-hidden="true">
+        <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3v3M9 8l3-2 3 2v3H9zM6 11h12v4H6zM4 15h16v5H4zM12 15v5" />
+        </symbol>
+        <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+                d="M8 13V6a1.500 1.500 0 013 0v5M11 11V4.500a1.500 1.500 0 013 0V11M14 11V6a1.500 1.500 0 013 0v8c0 4-2 7-6 7-3 0-4.500-1.500-6-4l-2-3a1.500 1.500 0 012.500-1.500L8 14" />
+        </symbol>
+        <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15zM5 19l8-8" />
+        </symbol>
+        <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="7" r="3" />
+            <circle cx="16" cy="7" r="3" />
+            <path d="M3 20v-3a4 4 0 014-4h2a4 4 0 014 4v3M13 14h4a4 4 0 014 4v2" />
+        </symbol>
+        <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3c4 5 6 8 6 11a6 6 0 01-12 0c0-3 2-6 6-11zM9.500 15a2.500 2.500 0 002.500 2.500" />
+        </symbol>
+        <symbol id="i-weave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 4h16v16H4zM4 9.300h16M4 14.700h16M9.300 4v16M14.700 4v16" />
+        </symbol>
+        <symbol id="i-chisel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14 3l7 7-3 1-5-5zM13 6L4 15l-1 6 6-1 9-9M7 13l4 4" />
+        </symbol>
+        <symbol id="i-scroll" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 4h11a2 2 0 012 2v1H9M7 4a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7M9 11h7M9 15h5" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" />
+            <circle cx="12" cy="9" r="2.5" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="6" />
+            <path d="M20 20l-4-4" />
+        </symbol>
+    </svg>
+
+    <header class="bg-[#002D25] text-white sticky top-0 z-40 bg-[#002D25] shadow-md">
+        <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+            <!-- Logo + title -->
+            <a href="/index.html" class="flex items-center gap-3 shrink-0">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-12 md:size-14 shrink-0 object-contain">
+                <div class="leading-tight">
+                    <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+                        Cambodian Culture & Heritage
+                    </h3>
+                    <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+                        វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+                    </p>
+                </div>
+            </a>
+
+            <!-- Nav links (hidden on mobile) -->
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a href="/index.html" class="hover:text-[#e6c874] transition ">Home</a>
+
+                <!-- Heritage dropdown -->
+                <div class="group relative">
+                    <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition"
+                        aria-haspopup="true">
+                        Heritage
+                        <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                            fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+
+                    <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+                    <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+                        <ul
+                            class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+                            <li><a href="/public/temple/angkor-wat.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                                    Wat</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                                    Vihear</a></li>
+                            <li><a href="/public/temple/Bayon.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+                            </li>
+                            <li><a href="/public/temple/chiso.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                    chiso</a></li>
+                            <!-- <li><a href="/public/temple/bonteay-chma.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li> -->
+                            <li class="mt-1 border-t border-white/10 pt-1">
+                                <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                                    temples →</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/public/culture/cultureExplore.html"
+                    class="border-b border-[#e6c874] pb-1 text-[#e6c874]">Culture</a>
+                <a href="about.html" class="hover:text-[#e6c874] transition">About</a>
+            </nav>
+
+            <!-- Search -->
+            <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+                <input type="text" name="search" placeholder="Search temples..."
+                    class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+                <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                </svg>
+            </div>
+
+            <!-- Language -->
+            <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="relative overflow-hidden bg-jade-900">
+            <div class="img-ph absolute inset-0 opacity-60" aria-hidden="true"><img
+                    src="/public/img/culture/handicraftHero.png" alt="" onerror="this.remove()" class="object-right">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-jade-900 via-jade-900/80 to-transparent"></div>
+            <div class="relative mx-auto max-w-7xl px-4 pb-16 pt-6 lg:px-8 lg:pb-24">
+                <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-cream-100">
+                    <a href="#" class="hover:text-gold-300">Home</a><span class="text-gold-500">›</span>
+                    <a href="#" class="hover:text-gold-300">Culture</a><span class="text-gold-500">›</span>
+                    <span aria-current="page">Handicrafts</span>
+                </nav>
+                <div class="mt-12 max-w-xl lg:mt-16">
+                    <h1 class="font-serif text-4xl font-semibold uppercase tracking-wide text-gold-400 sm:text-5xl">
+                        Handicrafts</h1>
+                    <p lang="km" class="mt-3 font-khmer text-3xl font-bold text-gold-300 sm:text-4xl">សិប្បកម្ម</p>
+                    <div class="my-5 flex items-center gap-2 text-gold-500" aria-hidden="true"><span
+                            class="h-px w-24 bg-gold-500/70"></span><span>◆</span></div>
+                    <p class="max-w-md text-base leading-relaxed text-cream-100 sm:text-lg">Cambodian handicrafts are
+                        living skills shaped by patient hands. Each thread, carving, and weave carries the patterns and
+                        stories of our ancestors.</p>
+                    <a href="#types"
+                        class="mt-8 inline-flex items-center gap-2 rounded bg-gold-500 px-6 py-3 font-semibold text-jade-900 transition hover:bg-gold-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-jade-900">
+                        Explore Crafts <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Craft -->
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-2 lg:px-8 lg:py-20">
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">The Art of Cambodian Craft</h2>
+                <p class="mt-4 max-w-lg leading-relaxed">Rooted in village life and temple traditions, Cambodian crafts
+                    turn silk, stone, palm leaf, and rattan into objects of beauty and daily use. Every piece is made by
+                    hand, and every pattern carries meaning.</p>
+                <ul class="mt-8 grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-3">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-hand" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Handmade Skill</h3>
+                        <p class="mt-1 text-xs leading-snug">Techniques refined over years of practice, one piece at a
+                            time.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-temple" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Cultural Identity</h3>
+                        <p class="mt-1 text-xs leading-snug">Patterns and motifs reflect Cambodia’s history, faith, and
+                            Angkor heritage.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-people" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Community Livelihood</h3>
+                        <p class="mt-1 text-xs leading-snug">Crafts support families and keep skills alive in villages
+                            and workshops.</p>
+                    </li>
+                </ul>
+            </div>
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/Cambodian-Handicrafts.png"
+                    alt="Cambodian artisans at work in a craft workshop" onerror="this.remove()">
+            </figure>
+        </section>
+        <!-- Types -->
+        <section id="types" class="bg-cream-100/60 py-14 lg:py-20">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8">
+                <div class="text-center">
+                    <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl"><span class="text-gold-500"
+                            aria-hidden="true">◆ </span>Traditional Cambodian Crafts<span class="text-gold-500"
+                            aria-hidden="true"> ◆</span></h2>
+                    <p class="mt-2 text-sm">Discover the most well-known handicrafts of Cambodia.</p>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-3">
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/OIP.png"
+                                alt="Weaver working at a silk loom" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Khmer traditional clothing</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Khmer traditional clothing refers to the traditional
+                                styles of dress worn by the Khmer people throughout history. Tracing their origins
+                                back to the early Common Era, Khmer costume and textile traditions were influenced
+                                principally by cultural contact with India, which served as a major source of both
+                                stylistic innovations and textiles used in the production of Khmer garments. Indian
+                                clothing traditions influenced Khmer dress styles, patterns, draping techniques and
+                                textile practices, which were subsequently adapted and incorporated into local
+                                traditions</p>
+                            <a href="https://en.wikipedia.org/wiki/Khmer_traditional_clothing"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/stonecarving.png"
+                                alt="Artisan carving an apsara figure in stone" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Stone Carving</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Inspired by the reliefs and statues of Angkor, stone
+                                carvers shape sandstone into apsaras, Buddhas, and temple motifs. The craft continues
+                                the sculpting tradition of the Khmer Empire.</p>
+                            <a href="https://christinairtours.com/informations.html?name=cambodia-art-handicraft"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/basketry.png"
+                                alt="Handwoven baskets made of palm leaf and rattan" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Basketry &amp; Palm Weaving</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Villagers weave rattan, bamboo, and palm leaves into
+                                baskets, mats, and household items. These practical crafts are made from local materials
+                                and vary from region to region.</p>
+                            <a href="#"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more  (not yet available) <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="mt-8 text-center md:hidden">
+                    <a href="#"
+                        class="inline-flex w-full items-center justify-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">View
+                        All Crafts <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+        <!-- History -->
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-[2fr_3fr] lg:px-8 lg:py-20">
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/Angkor-Wat-Bas-Relief-Carving.png"
+                    alt="Detailed stone carving at an Angkor temple" onerror="this.remove()">
+            </figure>
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">History &amp; Meaning <span
+                        class="text-gold-500" aria-hidden="true">◆</span></h2>
+                <p class="mt-4 max-w-2xl leading-relaxed">Khmer craftsmanship stretches back to the Angkor era, when
+                    artisans carved temples, wove textiles for the court, and made objects for daily life. These skills
+                    survived through families and villages, and many have been revived by training schools and artisan
+                    workshops.</p>
+                <p class="mt-4 max-w-2xl leading-relaxed">Every craft carries its own meaning. Patterns, colors, and
+                    forms often reflect nature, belief, and community, and are taught from master to apprentice.</p>
+                <ul class="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-scroll" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Ancient Origins</h3>
+                        <p class="mt-1 text-xs leading-snug">Skills that trace back to Angkor’s royal workshops and
+                            temples.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-drop" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Natural Dyes</h3>
+                        <p class="mt-1 text-xs leading-snug">Colors drawn from plants, bark, and other natural sources.
+                        </p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-weave" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Symbolic Patterns</h3>
+                        <p class="mt-1 text-xs leading-snug">Each motif and weave has a meaning and tells a story.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-chisel" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Master &amp; Apprentice</h3>
+                        <p class="mt-1 text-xs leading-snug">Knowledge is passed down by working side by side.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="mx-auto max-w-7xl px-4 pb-14 lg:px-8 lg:pb-20">
+            <div
+                class="flex flex-col items-start gap-5 rounded-xl border border-gold-500/50 bg-jade-900 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+                <div class="flex items-center gap-4">
+                    <svg class="hidden h-12 w-12 shrink-0 text-gold-400 sm:block">
+                        <use href="#i-temple" />
+                    </svg>
+                    <div>
+                        <h2 class="font-serif text-2xl font-semibold text-gold-300">Treasure the Work of Our Hands</h2>
+                        <p class="mt-1 text-sm text-cream-100">Support and preserve Cambodian artisans for future
+                            generations.</p>
+                    </div>
+                </div>
+                <a href="/index.html"
+                    class="inline-flex shrink-0 items-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">Explore
+                    More Heritage <svg class="h-4 w-4">
+                        <use href="#i-arrow" />
+                    </svg></a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#002D25] text-white">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+            <div class="flex items-center gap-3">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-8 md:size-10 shrink-0 object-contain">
+                <div>
+                    <p class="font-semibold text-[#e6c874]">Cambodia Culture &amp; Heritage</p>
+                    <p class="font-khmer text-[#e6c874] text-[11px]">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+                </div>
+            </div>
+
+            <div class="text-center text-white/70">
+                <p>Preserving our past, inspiring our future.</p>
+                <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+            </div>
+
+            <div class="flex items-center gap-4 text-white/70">
+                <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/facebook-svgrepo-com.png" alt="Facebook" class="size-5"> </a>
+                <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/instagram-svgrepo-com.png" alt="Instagram" class="size-5"> </a>
+                <span>© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+    </main>
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="lightbox-close" aria-label="Close"
+            class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold">&times;</button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+    </div>
+    <!-- linked javascript file -->
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

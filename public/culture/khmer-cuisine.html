@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khmer Cuisine</title>
+    <meta name="description"
+        content="Khmer cuisine is a living tradition of fresh herbs, fragrant spice pastes, and shared meals, passed down through generations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Khmer:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { jade: { 900: '#0b231c', 800: '#10302a', 700: '#173d34' }, gold: { 300: '#e6c677', 400: '#d4a84b', 500: '#c19235', 600: '#a67a28' }, cream: { 50: '#fcf9f2', 100: '#f6efe0', 200: '#eadfc6' } },
+                    fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'], khmer: ['"Noto Serif Khmer"', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .img-ph {
+            background: linear-gradient(135deg, #2a1d10, #6b4a1c 55%, #1c2f28);
+        }
+
+        .img-ph img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-cream-50 font-sans text-stone-700 antialiased">
+    <svg class="hidden" aria-hidden="true">
+        <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3v3M9 8l3-2 3 2v3H9zM6 11h12v4H6zM4 15h16v5H4zM12 15v5" />
+        </symbol>
+        <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 4v16M6 20h12M5 8h14M5 8l-3 7a3.5 3.5 0 006 0zM19 8l-3 7a3.5 3.5 0 006 0z" />
+        </symbol>
+        <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15zM5 19l8-8" />
+        </symbol>
+        <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="7" r="3" />
+            <circle cx="16" cy="7" r="3" />
+            <path d="M3 20v-3a4 4 0 014-4h2a4 4 0 014 4v3M13 14h4a4 4 0 014 4v2" />
+        </symbol>
+        <symbol id="i-pot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 10h14v4a6 6 0 01-6 6h-2a6 6 0 01-6-6zM3 10h18M9 5c0 1 1 1 1 2M14 5c0 1 1 1 1 2" />
+        </symbol>
+        <symbol id="i-fish" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 12c3-5 9-6 13-2l5-3v10l-5-3c-4 4-10 3-13-2zM8 11.5h.01" />
+        </symbol>
+        <symbol id="i-herb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 21V9M12 13c-4 0-6-2-6-6 4 0 6 2 6 6zM12 10c0-4 2-6 6-6 0 4-2 6-6 6z" />
+        </symbol>
+        <symbol id="i-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 11h18a9 9 0 01-18 0zM8 20h8M7 8c0-2 3-2 3-4M13 8c0-2 3-2 3-4" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" />
+            <circle cx="12" cy="9" r="2.5" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="6" />
+            <path d="M20 20l-4-4" />
+        </symbol>
+    </svg>
+
+    <!-- header -->
+    <header class="bg-[#002D25] text-white sticky top-0 z-40 bg-[#002D25] shadow-md">
+        <div class="flex h-[72px] items-center justify-between gap-6 px-6 md:px-[5%]">
+
+            <!-- Logo + title -->
+            <a href="/index.html" class="flex items-center gap-3 shrink-0">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-12 md:size-14 shrink-0 object-contain">
+                <div class="leading-tight">
+                    <h3 class="font-serif text-base md:text-xl font-semibold text-[#e6c874]">
+                        Cambodian Culture & Heritage
+                    </h3>
+                    <p class="text-xs md:text-sm text-[#e6c874] leading-relaxed">
+                        វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា
+                    </p>
+                </div>
+            </a>
+
+            <!-- Nav links (hidden on mobile) -->
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a href="/index.html" class="hover:text-[#e6c874] transition ">Home</a>
+
+                <!-- Heritage dropdown -->
+                <div class="group relative">
+                    <button type="button" class="flex items-center gap-1 hover:text-[#e6c874] transition"
+                        aria-haspopup="true">
+                        Heritage
+                        <svg class="size-3 shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                            fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+
+                    <!-- pt-3 bridges the gap so the menu doesn't close when moving the mouse -->
+                    <div class="invisible opacity-0 translate-y-1
+                group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0
+                absolute left-0 top-full z-50 pt-3 transition duration-150">
+                        <ul
+                            class="w-48 overflow-hidden rounded-lg border border-[#e6c874]/30 bg-[#002D25] py-2 shadow-lg">
+                            <li><a href="/public/temple/angkor-wat.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Angkor
+                                    Wat</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Preah
+                                    Vihear</a></li>
+                            <li><a href="/public/temple/Bayon.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">Bayon</a>
+                            </li>
+                            <li><a href="/public/temple/chiso.html"
+                                    class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                    chiso</a></li>
+                            <!-- <li><a href="/public/temple/bonteay-chma.html"
+                                        class="block px-4 py-2 hover:bg-white/10 hover:text-[#e6c874]">
+                                        bonteay chma</a></li> -->
+                            <li class="mt-1 border-t border-white/10 pt-1">
+                                <a href="#" class="block px-4 py-2 text-[#e6c874] hover:bg-white/10">View all
+                                    temples →</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="/public/culture/cultureExplore.html"
+                    class="border-b border-[#e6c874] pb-1 text-[#e6c874]">Culture</a>
+                <a href="about.html" class="hover:text-[#e6c874] transition">About</a>
+            </nav>
+
+            <!-- Search -->
+            <div class="hidden lg:flex items-center gap-2 w-56 rounded-full border border-white/40 px-4 py-1.5">
+                <input type="text" name="search" placeholder="Search temples..."
+                    class="w-full bg-transparent text-xs placeholder:text-white/80 outline-none">
+                <svg class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                </svg>
+            </div>
+
+            <!-- Language -->
+            <p class="shrink-0 text-xs text-[#e6c874]">KH | EN</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- hero section -->
+        <section class="relative overflow-hidden bg-jade-900">
+            <div class="img-ph absolute inset-0 opacity-60" aria-hidden="true"><img
+                    src="/public/img/culture/nombanchok.png" alt="" onerror="this.remove()" class="object-right"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-jade-900 via-jade-900/80 to-transparent"></div>
+            <div class="relative mx-auto max-w-7xl px-4 pb-16 pt-6 lg:px-8 lg:pb-24">
+                <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-cream-100">
+                    <a href="#" class="hover:text-gold-300">Home</a><span class="text-gold-500">›</span>
+                    <a href="#" class="hover:text-gold-300">Culture</a><span class="text-gold-500">›</span>
+                    <span aria-current="page">Khmer Cuisine</span>
+                </nav>
+                <div class="mt-12 max-w-xl lg:mt-16">
+                    <h1 class="font-serif text-4xl font-semibold uppercase tracking-wide text-gold-400 sm:text-5xl">
+                        Khmer Cuisine</h1>
+                    <p lang="km" class="mt-3 font-khmer text-3xl font-bold text-gold-300 sm:text-4xl">ម្ហូបខ្មែរ</p>
+                    <div class="my-5 flex items-center gap-2 text-gold-500" aria-hidden="true"><span
+                            class="h-px w-24 bg-gold-500/70"></span><span>◆</span></div>
+                    <p class="max-w-md text-base leading-relaxed text-cream-100 sm:text-lg">Khmer cuisine is a living
+                        tradition of fresh herbs, fragrant spice pastes, and shared meals. Each dish tells a story,
+                        passed down from kitchen to kitchen.</p>
+                    <a href="#types"
+                        class="mt-8 inline-flex items-center gap-2 rounded bg-gold-500 px-6 py-3 font-semibold text-jade-900 transition hover:bg-gold-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-jade-900">
+                        Explore Dishes <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Flavors -->
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-2 lg:px-8 lg:py-20">
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">The Flavors of Cambodia</h2>
+                <p class="mt-4 max-w-lg leading-relaxed">Rooted in rice farming, rivers, and the Tonlé Sap, Khmer
+                    cooking balances sweet, sour, salty, and bitter in every meal. Gentle spices, lemongrass, and fresh
+                    herbs give each dish its character, and the food is made to be shared.</p>
+                <ul class="mt-8 grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-3">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-scale" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Balanced Taste</h3>
+                        <p class="mt-1 text-xs leading-snug">Sweet, sour, salty, and bitter come together in harmony,
+                            with heat added at the table.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-leaf" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Fresh Ingredients</h3>
+                        <p class="mt-1 text-xs leading-snug">Rice, river fish, vegetables, and herbs, chosen by the
+                            season and the market.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-people" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Shared Meals</h3>
+                        <p class="mt-1 text-xs leading-snug">Dishes are set in the middle of the table so family and
+                            friends eat together.</p>
+                    </li>
+                </ul>
+            </div>
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/amok.png"
+                    alt="A table of shared Khmer dishes with rice, soup, and fresh herbs" onerror="this.remove()">
+            </figure>
+        </section>
+        <!-- Types -->
+        <section id="types" class="bg-cream-100/60 py-14 lg:py-20">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8">
+                <div class="text-center">
+                    <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl"><span class="text-gold-500"
+                            aria-hidden="true">◆ </span>Signature Khmer Dishes<span class="text-gold-500"
+                            aria-hidden="true"> ◆</span></h2>
+                    <p class="mt-2 text-sm">Discover the most well-known dishes of Cambodia.</p>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-3">
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/amokType.png"
+                                alt="Fish amok served in a banana leaf bowl" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Fish Amok</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Fish steamed with coconut milk and kroeung spice
+                                paste in a banana leaf cup, with a soft, mousse-like texture. It is often called the
+                                national dish of Cambodia.</p>
+                            <a href="https://en.wikipedia.org/wiki/Fish_amok"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/loklak.png"
+                                alt="Beef lok lak with lime and pepper dipping sauce" onerror="this.remove()"></div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Lok Lak</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Marinated beef stir-fried until tender and served
+                                over fresh greens with rice and a tangy lime and black pepper dipping sauce. A favorite
+                                at family tables and restaurants.</p>
+                            <a href="https://en.wikipedia.org/wiki/Shaking_beef"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-lg border border-cream-200 bg-cream-50 shadow-sm">
+                        <div class="img-ph aspect-[16/9]"><img src="/public/img/culture/nombanchokType.png"
+                                alt="Num banh chok rice noodles with herbs and fish gravy" onerror="this.remove()">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-serif text-xl font-bold text-jade-800">Num Banh Chok</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Fresh rice noodles topped with a green fish-based
+                                gravy and a generous pile of raw vegetables and herbs. Popular at breakfast and at
+                                festivals across the country.</p>
+                            <a href="https://en.wikipedia.org/wiki/Num_banh_chok"
+                                class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-gold-600 hover:text-gold-500">Learn
+                                more <svg class="h-3.5 w-3.5">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="mt-8 text-center md:hidden">
+                    <a href="#"
+                        class="inline-flex w-full items-center justify-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">View
+                        All Dishes <svg class="h-4 w-4">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+        <!-- History -->
+        <section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 lg:grid-cols-[2fr_3fr] lg:px-8 lg:py-20">
+            <figure class="img-ph aspect-[4/3] overflow-hidden rounded-lg border border-gold-500/40 shadow-lg">
+                <img src="/public/img/culture/porridge.png" alt="Cook pounding spice paste in a traditional mortar"
+                    onerror="this.remove()">
+            </figure>
+            <div>
+                <h2 class="font-serif text-3xl font-semibold text-jade-800 sm:text-4xl">History &amp; Meaning <span
+                        class="text-gold-500" aria-hidden="true">◆</span></h2>
+                <p class="mt-4 max-w-2xl leading-relaxed">Khmer cuisine grew alongside rice farming and the river
+                    systems of Cambodia, and was shaped over centuries by trade and contact with India, China, and
+                    France. Many recipes began in village homes and royal kitchens before spreading across the country.
+                </p>
+                <p class="mt-4 max-w-2xl leading-relaxed">Food connects family, festivals, and ceremonies. Meals mark
+                    the Khmer New Year, Pchum Ben, and weddings, and recipes are taught by example, from one generation
+                    to the next.</p>
+                <ul class="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-pot" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Kroeung Paste</h3>
+                        <p class="mt-1 text-xs leading-snug">Lemongrass, galangal, turmeric, and kaffir lime pounded
+                            into a fragrant base.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-fish" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Prahok</h3>
+                        <p class="mt-1 text-xs leading-snug">Fermented fish paste that adds deep, savory flavor to soups
+                            and dips.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-herb" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Fresh Herbs</h3>
+                        <p class="mt-1 text-xs leading-snug">Mint, basil, and greens served raw for freshness and
+                            balance.</p>
+                    </li>
+                    <li class="text-center">
+                        <span
+                            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500 bg-cream-100 text-gold-600"><svg
+                                class="h-7 w-7">
+                                <use href="#i-bowl" />
+                            </svg></span>
+                        <h3 class="mt-3 font-serif text-base font-bold text-jade-800">Rice at the Center</h3>
+                        <p class="mt-1 text-xs leading-snug">Every meal is built around rice, with dishes shared
+                            alongside it.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- CTA -->
+        <section class="mx-auto max-w-7xl px-4 pb-14 lg:px-8 lg:pb-20">
+            <div
+                class="flex flex-col items-start gap-5 rounded-xl border border-gold-500/50 bg-jade-900 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+                <div class="flex items-center gap-4">
+                    <svg class="hidden h-12 w-12 shrink-0 text-gold-400 sm:block">
+                        <use href="#i-temple" />
+                    </svg>
+                    <div>
+                        <h2 class="font-serif text-2xl font-semibold text-gold-300">Taste the Heart of Our Heritage</h2>
+                        <p class="mt-1 text-sm text-cream-100">Support and preserve Khmer culinary traditions for future
+                            generations.</p>
+                    </div>
+                </div>
+                <a href="/index.html"
+                    class="inline-flex shrink-0 items-center gap-2 rounded bg-gold-500 px-6 py-3 text-sm font-semibold text-jade-900 hover:bg-gold-400">Explore
+                    More Heritage <svg class="h-4 w-4">
+                        <use href="#i-arrow" />
+                    </svg></a>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#002D25] text-white">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+            <div class="flex items-center gap-3">
+                <img src="/public/img/angkorIconTRAN.png" alt="Angkor Wat icon"
+                    class="size-8 md:size-10 shrink-0 object-contain">
+                <div>
+                    <p class="font-semibold text-[#e6c874]">Cambodia Culture &amp; Heritage</p>
+                    <p class="font-khmer text-[#e6c874] text-[11px]">វប្បធម៌ និង បេតិកភណ្ឌកម្ពុជា</p>
+                </div>
+            </div>
+
+            <div class="text-center text-white/70">
+                <p>Preserving our past, inspiring our future.</p>
+                <p class="font-khmer text-[11px]">រក្សាអតីតកាល ជំរុញអនាគត</p>
+            </div>
+
+            <div class="flex items-center gap-4 text-white/70">
+                <a href="#" aria-label="Facebook" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/facebook-svgrepo-com.png" alt="Facebook" class="size-5"> </a>
+                <a href="#" aria-label="Instagram" class="hover:text-[#e6c874]"> <img
+                        src="/public/img/instagram-svgrepo-com.png" alt="Instagram" class="size-5"> </a>
+                <span>© 2025 Cambodia Culture &amp; Heritage. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+    </main>
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="lightbox-close" aria-label="Close"
+            class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-gold">&times;</button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded" />
+    </div>
+    <!-- linked javascript file -->
+    <script src="/js/main.js"></script>
+    </main>
+
+
+
+</body>
+
+</html>
